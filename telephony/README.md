@@ -5,7 +5,7 @@ This folder adds a **Python telephony WebSocket service** modeled after the work
 
 ### Goals (MVP)
 - Accept **Waybeo** telephony WebSocket connections (8kHz PCM sample arrays)
-- Bridge audio to **Gemini Live** (`gemini-live-2.5-flash-native-audio`) using the **same Kia prompt + Aoede voice**
+- Bridge audio to **Gemini Live** (`gemini-live-2.5-flash-native-audio`) using the **same Artemis prompt + Aoede voice**
 - Support responsive playback and basic barge‑in (buffer clearing on interruption events)
 
 ### Ports / paths (match your existing convention)

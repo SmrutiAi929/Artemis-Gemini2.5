@@ -26,6 +26,11 @@ from websockets.exceptions import ConnectionClosed
 from config import Config
 from audio_processor import AudioProcessor, AudioRates
 from gemini_live import GeminiLiveSession, GeminiSessionConfig
+from doctor_utils import load_doctor_data, search_doctor_by_name, search_doctors_by_department, format_doctor_info, get_all_departments
+
+# Load doctor data once at module level
+DOCTOR_DATA = load_doctor_data()
+print(f"✅ Loaded doctor data: {len(DOCTOR_DATA)} departments, {sum(len(docs) for docs in DOCTOR_DATA.values())} total doctors")
 
 
 @dataclass
@@ -39,13 +44,33 @@ class TelephonySession:
 
 
 def _read_prompt_text() -> str:
-    prompt_file = os.getenv("PROMPT_FILE", os.path.join(os.path.dirname(__file__), "kia_prompt.txt"))
+    prompt_file = os.getenv("PROMPT_FILE", os.path.join(os.path.dirname(__file__), "Artemis_prompt.txt"))
     try:
         with open(prompt_file, "r", encoding="utf-8") as f:
-            return f.read()
+            base_prompt = f.read()
+        
+        # Append doctor database information
+        doctor_info = "\n\n" + "="*50 + "\n"
+        doctor_info += "DOCTOR DATABASE AVAILABLE\n"
+        doctor_info += "="*50 + "\n\n"
+        doctor_info += f"You have access to information about {sum(len(docs) for docs in DOCTOR_DATA.values())} doctors across {len(DOCTOR_DATA)} departments.\n\n"
+        doctor_info += "Available Departments:\n"
+        for dept in get_all_departments(DOCTOR_DATA):
+            count = len(DOCTOR_DATA[dept])
+            doctor_info += f"- {dept}: {count} doctor(s)\n"
+        doctor_info += "\nWhen a patient asks about a doctor or department, search the database and provide EXACT information including:\n"
+        doctor_info += "- Doctor name and designation\n"
+        doctor_info += "- Available days and timings\n"
+        doctor_info += "- Consultation fee\n"
+        doctor_info += "- ECHS/CGHS status and restrictions\n"
+        doctor_info += "- Coordinator contact (if available)\n"
+        doctor_info += "- Any appointment restrictions or panel timing notes\n"
+        
+        return base_prompt + doctor_info
     except Exception:
         # fallback: minimal prompt if file missing
-        return "You are a helpful Kia Motors sales assistant. Be concise and friendly."
+        return "You are a helpful Artemis Hospital assistant. Be concise and friendly."
+
 
 
 def _extract_audio_b64_from_gemini_message(msg: Dict[str, Any]) -> Optional[str]:

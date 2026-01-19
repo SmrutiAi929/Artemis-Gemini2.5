@@ -1,0 +1,4367 @@
+{
+    "Internal Medicine": [
+        {
+            "consultant_name": "Dr Arpit Jain",
+            "echs_cghs": "YES",
+            "panel_timing": "Mon, Tue, Thu & Fri- 2- 3 PM ( only follow up patients and not more than 2 appointments)",
+            "designation": "Head - Internal Medicine",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "10 am - 4 pm",
+                    "days": "Tue, Fri & Sat"
+                },
+                {
+                    "time": "10 am - 1 pm",
+                    "days": "Wed"
+                },
+                {
+                    "time": "1pm - 8 pm",
+                    "days": "Mon & Thur"
+                }
+            ],
+            "max_appointments_or_restrictions": "only follow up patients and not more than 2 appointments; Mon, Tue, Thu & Fri- 2- 3 PM ( only follow up patients and not more than 2 appointments)",
+            "fee": "Rs 1500",
+            "coordinator_name": "Vipin",
+            "coordinator_contact": "8376991562",
+            "notes": "",
+            "restrictions": "only follow up patients and not more than 2 appointments; Mon, Tue, Thu & Fri- 2- 3 PM ( only follow up patients and not more than 2 appointments)"
+        },
+        {
+            "consultant_name": "Dr Seema Dhir",
+            "echs_cghs": "YES",
+            "panel_timing": "Tue, Wed & Fri-  3 PM & 3:15 PM ( only follow up patients)",
+            "designation": "Sr. Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am - 4 pm",
+                    "days": "Wed & Fri"
+                },
+                {
+                    "time": "10 am - 6 pm",
+                    "days": "Sat"
+                },
+                {
+                    "time": "10 am - 1 pm",
+                    "days": "Mon & Thur"
+                },
+                {
+                    "time": "1 pm - 8 pm",
+                    "days": "Tue"
+                }
+            ],
+            "max_appointments_or_restrictions": "only follow up patients; Tue, Wed & Fri- 3 PM & 3:15 PM ( only follow up patients)",
+            "fee": "Rs 1500",
+            "coordinator_name": "Vipin",
+            "coordinator_contact": "8376991562",
+            "notes": "",
+            "restrictions": "only follow up patients; Tue, Wed & Fri- 3 PM & 3:15 PM ( only follow up patients)"
+        },
+        {
+            "consultant_name": "Dr P Venkata Krishnan",
+            "echs_cghs": "YES",
+            "panel_timing": "Share Coordinator's number only for follow up patient",
+            "designation": "Sr. Consultant",
+            "appointment_given_by": "Coordinator for Panel",
+            "timing": [
+                {
+                    "time": "10 am - 1 pm",
+                    "days": "Tue & Thur"
+                },
+                {
+                    "time": "12 pm - 3 pm",
+                    "days": "Mon & Sat"
+                },
+                {
+                    "time": "1pm - 8 pm",
+                    "days": "Wed & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "Share Coordinator's number only for follow up patient",
+            "fee": "Rs 1500",
+            "coordinator_name": "Kanika",
+            "coordinator_contact": "9716811119",
+            "notes": "",
+            "restrictions": "Share Coordinator's number only for follow up patient"
+        },
+        {
+            "consultant_name": "Internal Medicine Team",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "1:30 pm - 2:50 pm",
+                    "days": "Mon-Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1100",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        }
+    ],
+    "Anaesthesia": [
+        {
+            "consultant_name": "ANESTHESIA SERVICES",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "",
+            "appointment_given_by": "Walk -in",
+            "timing": [
+                {
+                    "time": "9 am - 4:30 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1200",
+            "coordinator_name": "Anaesthesia",
+            "coordinator_contact": "7130",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "CARDIOLOGY",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Kuldeep Arora",
+            "echs_cghs": "YES",
+            "panel_timing": "Mon & Thur 2 PM to 4 PM\nFriday 11 AM - 2 PM",
+            "designation": "Unit-1 Head & Chief Cath Lab",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10:30 am - 3:00 pm",
+                    "days": "Tue, Fri, & Sat"
+                },
+                {
+                    "time": "9 am - 6:00 pm",
+                    "days": "Mon & Thur"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Mr. Pramod",
+            "coordinator_contact": "9716837010",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Amit Kumar Chaurasia",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Unit-2 Chief Cath Lab Unit 1 & TAVI",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am - 4 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Ms Swati Arora",
+            "coordinator_contact": "9716837039",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Sameer Mehrotra",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Unit-3 Chief Interventional Cardiology & Electrophysiology",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am - 3:30 pm",
+                    "days": "Mon, Tue & Thur"
+                },
+                {
+                    "time": "10 am - 5:00 pm",
+                    "days": "Wed & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Mr Giriraj",
+            "coordinator_contact": "9868141336",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Rahul Mehrotra",
+            "echs_cghs": "YES",
+            "panel_timing": "Maximum 6 Panel Appointments",
+            "designation": "Unit-4 Chief NIC & Clinical Cardiology",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9:30 am - 5 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "Maximum 6 Panel Appointments",
+            "fee": "Rs 1600",
+            "coordinator_name": "Mr. Bhajan Lal Pandit",
+            "coordinator_contact": "7669288970",
+            "notes": "",
+            "restrictions": "Maximum 6 Panel Appointments"
+        },
+        {
+            "consultant_name": "Dr. DK Jhamb",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Chief Cardiology & Group Head Cardiology",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10:00 am - 3 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Ms. Neelam",
+            "coordinator_contact": "9810820749",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr D. K. Jhamb / Dr Ankur Kaushik",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "03:00 Pm - 8 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "Ms. Neelam",
+            "coordinator_contact": "9810820749",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Sushant Mishra",
+            "echs_cghs": "No Panel appointment in evening OPD",
+            "panel_timing": "",
+            "designation": "Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "5 pm - 7 pm",
+                    "days": "Tue & Tur"
+                },
+                {
+                    "time": "10 am - 3 pm",
+                    "days": "Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1100",
+            "coordinator_name": "Mr Giraraj",
+            "coordinator_contact": "9868141336",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. B Kalra",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Associate Chief - Cardiology (NIC)",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10:30 am - 4 pm",
+                    "days": "Tue, Thur & Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1300",
+            "coordinator_name": "NIC Team",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "DERMATOLOGY",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "Pratibha",
+            "coordinator_contact": "8586922890",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Monica Bambroo",
+            "echs_cghs": "YES",
+            "panel_timing": "Mon - 2pm - 3pm (only follow up patient)",
+            "designation": "Head",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9:30 am -3 pm",
+                    "days": "Mon"
+                }
+            ],
+            "max_appointments_or_restrictions": "only follow up patient; Mon - 2pm - 3pm (only follow up patient)",
+            "fee": "Rs 1500",
+            "coordinator_name": "Pratibha",
+            "coordinator_contact": "8586922890",
+            "notes": "",
+            "restrictions": "only follow up patient; Mon - 2pm - 3pm (only follow up patient)"
+        },
+        {
+            "consultant_name": "Dr. Shifa Yadav",
+            "echs_cghs": "YES",
+            "panel_timing": "Mon - Sat - 12 pm - 1pm",
+            "designation": "Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am - 3 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1300",
+            "coordinator_name": "Pratibha",
+            "coordinator_contact": "8586922890",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Noor Sharma",
+            "echs_cghs": "YES",
+            "panel_timing": "Mon - Sat - 2 pm - 3 pm",
+            "designation": "Attending Consultant - Dermatology",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "11 am - 5 pm",
+                    "days": "Mon-Wed, Fri & Sat"
+                },
+                {
+                    "time": "2 Pm - 7 Pm",
+                    "days": "Thu"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1100",
+            "coordinator_name": "Pratibha",
+            "coordinator_contact": "8586922890",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Ranchit Narang",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Classified Specialist",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9 am - 11 pm and 3 Pm - 5 Pm",
+                    "days": "Mon-Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1100",
+            "coordinator_name": "Pratibha",
+            "coordinator_contact": "8586922890",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Ramesh Venkatachari",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Visiting Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "3 Pm - 6 Pm",
+                    "days": "Mo,Th & Sa"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 2000",
+            "coordinator_name": "Pratibha",
+            "coordinator_contact": "8586922890",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "CTVS",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. (Prof.) Surendra Nath Khanna",
+            "echs_cghs": "YES",
+            "panel_timing": "Share Coordinator's number",
+            "designation": "Chairperson, Adult Cardiac Surgery & Heart-Lung Transplant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am to 6 pm",
+                    "days": "Mom-Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "CRITICAL CARE",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Jeetendra Sharma",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Chief- Critical Care - Unit- 2",
+            "appointment_given_by": "Critical Care",
+            "timing": [
+                {
+                    "time": "2 pm - 6 pm",
+                    "days": "Mon- Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1400",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "DENTAL",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Anjana Satyajit",
+            "echs_cghs": "NO \n(Only consultation is covered)",
+            "panel_timing": "Transfer to the Department",
+            "designation": "Head - Dentistry",
+            "appointment_given_by": "Department",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "Dental",
+            "coordinator_contact": "7023/7024",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Niharika Singh",
+            "echs_cghs": "NO \n(Only consultation is covered)",
+            "panel_timing": "Transfer to the Department",
+            "designation": "Registrar - Dentistry",
+            "appointment_given_by": "Department",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "Dental",
+            "coordinator_contact": "7023/7024",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "DIETETICS",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dietician",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Dietetics",
+            "appointment_given_by": "Walk -in",
+            "timing": [
+                {
+                    "time": "12 pm - 4 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1000",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "ENT",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Shashidhar",
+            "echs_cghs": "NO",
+            "panel_timing": "Ask patient to visit the App",
+            "designation": "Head - Surgery (ENT)",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "2 pm -4:30 pm",
+                    "days": "Mon, Wed"
+                },
+                {
+                    "time": "11:30 am - 2:00 pm",
+                    "days": "Tue,Fri & Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Mr.Jeetender",
+            "coordinator_contact": "8766299823",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Poonam Gautam",
+            "echs_cghs": "YES",
+            "panel_timing": "Mon to Fri any time, Sat only 4 appointments",
+            "designation": "Sr. Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9:30 AM to 11:30 AM",
+                    "days": "Mon & Wed"
+                },
+                {
+                    "time": "02:10 PM to 04:30 PM",
+                    "days": "Tue"
+                },
+                {
+                    "time": "03:00 PM to 04:30 PM",
+                    "days": "Thu"
+                },
+                {
+                    "time": "09:30 AM to 04:30 PM",
+                    "days": "Fri"
+                },
+                {
+                    "time": "11:30 AM to 01:30 PM",
+                    "days": "Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "Mon to Fri any time, Sat only 4 appointments",
+            "fee": "Rs. 1400",
+            "coordinator_name": "Mr.Jeetender",
+            "coordinator_contact": "8766299823",
+            "notes": "",
+            "restrictions": "Mon to Fri any time, Sat only 4 appointments"
+        },
+        {
+            "consultant_name": "Dr Dilpreet Bajwa",
+            "echs_cghs": "YES",
+            "panel_timing": "Maximum 4 Appointments Mon to Sat",
+            "designation": "Associate Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "11:30 am - 2:00 pm",
+                    "days": "Mon"
+                },
+                {
+                    "time": "4:30 pm - 6:30 pm",
+                    "days": "Tue"
+                },
+                {
+                    "time": "09:30 am - 2:00 pm",
+                    "days": "Wed"
+                },
+                {
+                    "time": "12:30 am- 02:30 pm",
+                    "days": "Thu"
+                },
+                {
+                    "time": "09:30 am - 11:30 pm",
+                    "days": "Fri"
+                },
+                {
+                    "time": "02:10 am- 04:30 pm",
+                    "days": "Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "Maximum 4 Appointments Mon to Sat",
+            "fee": "Rs 1300",
+            "coordinator_name": "Mr.Jeetender",
+            "coordinator_contact": "8766299823",
+            "notes": "",
+            "restrictions": "Maximum 4 Appointments Mon to Sat"
+        },
+        {
+            "consultant_name": "Dr Trisha Srivastava",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Associate Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9:30 am - 11:30 am",
+                    "days": "Tue & Sat"
+                },
+                {
+                    "time": "4:30 pm - 6:30 pm",
+                    "days": "Wed"
+                },
+                {
+                    "time": "11:30 pm - 2:00 pm",
+                    "days": "Thu"
+                },
+                {
+                    "time": "15:00 am - 4:30 pm",
+                    "days": "Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1200",
+            "coordinator_name": "Mr.Jeetender",
+            "coordinator_contact": "8766299823",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Manan Balhara",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Registrar",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9:30 am - 11:30 am & 4:30 PM  -6:30 PM",
+                    "days": "Mon"
+                },
+                {
+                    "time": "2:00 PM - 4:30 PM",
+                    "days": "Tue"
+                },
+                {
+                    "time": "9:30 am - 11:30 am",
+                    "days": "Thur"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1000",
+            "coordinator_name": "Mr.Jeetender",
+            "coordinator_contact": "8766299823",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Varsha",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "DNB Trainee",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "4:30 pm - 6:30 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1100",
+            "coordinator_name": "Mr.Jeetender",
+            "coordinator_contact": "8766299823",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "ENDOCRINOLOGY",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Dheeraj Kapoor",
+            "echs_cghs": "ECHS- Covered \nCGHS Not Covered",
+            "panel_timing": "CGHS is not Covered but we can give them appointment between 11 AM to 12 Noon on cash basis\n\nECHS,  timings would be between 3:30 pm to 4 pm",
+            "designation": "",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "10 am - 4 pm",
+                    "days": "Tue, Wed & Thu"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "Fetal Medicine",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Ashutosh Gupta",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Head - Fetal Medicine",
+            "appointment_given_by": "Confirm with Doctor",
+            "timing": [
+                {
+                    "time": "9 am - 12 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "GASTROENTEROLOGY",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Bimal Kumar Sahu",
+            "echs_cghs": "YES",
+            "panel_timing": "Wed, Thu & Fri - 1:30 pm - 2:30 pm",
+            "designation": "Sr. Consultant & In-Charge",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "08:30 am to 03:30 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs. 1400",
+            "coordinator_name": "Mr. Vijender",
+            "coordinator_contact": "9871899788",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. M.A. Mir",
+            "echs_cghs": "NO",
+            "panel_timing": "Ask patient to visit the App",
+            "designation": "Unit Head - Gastroenterology (Unit III)",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "9 am - 1 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1300",
+            "coordinator_name": "Mr Deepak",
+            "coordinator_contact": "9896385557",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Rishabh Patel",
+            "echs_cghs": "NO",
+            "panel_timing": "Ask patient to visit the App",
+            "designation": "Consultant",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "4 pm - 7 pm",
+                    "days": "MO,TU,WE,TH &FR"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1000",
+            "coordinator_name": "Mr. Vijender",
+            "coordinator_contact": "9871899788",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "GENERAL SURGERY",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Paritosh S Gupta",
+            "echs_cghs": "YES",
+            "panel_timing": "Wed & Sat-  2 PM to 3 PM (maximum 3 appointments)",
+            "designation": "Chief General MI and Bariatric Robotic Surgery (Unit - 1)",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am - 6 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "maximum 3 appointments; Wed & Sat- 2 PM to 3 PM (maximum 3 appointments)",
+            "fee": "Rs 1500",
+            "coordinator_name": "Mr. Nitin",
+            "coordinator_contact": "8860634697",
+            "notes": "",
+            "restrictions": "maximum 3 appointments; Wed & Sat- 2 PM to 3 PM (maximum 3 appointments)"
+        },
+        {
+            "consultant_name": "Dr. Kapil Kochhar",
+            "echs_cghs": "YES",
+            "panel_timing": "Tue  & Fri 2 PM to 3 PM",
+            "designation": "Head - General, MI & Bariatric Surgery (Unit 2",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "4 pm - 6 pm",
+                    "days": "Mon & Thur"
+                },
+                {
+                    "time": "2 pm - 4 pm",
+                    "days": "Tue & Fri"
+                },
+                {
+                    "time": "9 pm - 2 pm",
+                    "days": "Wed & Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Ms. Dushprabha",
+            "coordinator_contact": "9871200108",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr.Suresh Kumar",
+            "echs_cghs": "YES",
+            "panel_timing": "Mon & Thur - 2 PM to 3 PM",
+            "designation": "Sr. Consultant & Unit Incharge (Unit III)",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "10 am - 6 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Mr. Nitin",
+            "coordinator_contact": "8860634697",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Rakesh Durkhure",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Head - General, MI & Bariatric Surgery (Unit IV)",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "10 am - 6 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Manjul Bawa",
+            "echs_cghs": "YES",
+            "panel_timing": "Mon-Sat 10:30 am to 1 pm",
+            "designation": "Consultant",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "10 am - 8 pm",
+                    "days": "Mon - Fri"
+                },
+                {
+                    "time": "10 am - 5 pm",
+                    "days": "Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1000",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr.Hitender Singh",
+            "echs_cghs": "No Panel appointment in evening OPD",
+            "panel_timing": "",
+            "designation": "",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "6pm - 8 pm",
+                    "days": "Tue & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Pramod",
+            "echs_cghs": "No Panel appointment in evening OPD",
+            "panel_timing": "",
+            "designation": "DNB Trainee",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "6pm - 8 pm",
+                    "days": "Wed"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "Geriatric Medicine",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. (Prof) Prasun Chatterjee",
+            "echs_cghs": "ECHS- Covered \nCGHS Not Listed",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Chief – Geriatric Medicine",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "10:00 am - 4:30 pm",
+                    "days": "Mon - Fri"
+                },
+                {
+                    "time": "10:00 am - 1:00 pm",
+                    "days": "Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Team Billing- Rs. 1500",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Meenal Thakral",
+            "echs_cghs": "ECHS- Covered \nCGHS Not Listed",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Classified Specialist",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "09:30:00 - 5:30 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Team Billing- Rs. 1500",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "Gynae Onco",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "Ms Divya",
+            "coordinator_contact": "7290011530",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Rupinder Sekhon",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Chairperson Gynae Oncology",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9 am - 2 pm",
+                    "days": "Mon, Wed & Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Ms Divya",
+            "coordinator_contact": "7290011530",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Amita Naithani",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Senior Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "12 pm - 2 pm  & 5 pm -8 pm",
+                    "days": "Mon"
+                },
+                {
+                    "time": "9 am - 6 pm",
+                    "days": "Wed"
+                },
+                {
+                    "time": "9 am - 11 am & 12pm - 6pm",
+                    "days": "Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Ms Divya",
+            "coordinator_contact": "7290011530",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "Gynae Cosmetology",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Vandana Narula",
+            "echs_cghs": "NO (Cosmetology not covered)",
+            "panel_timing": "",
+            "designation": "Courtesy Consultant (Gynae Cosmetology)",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "4 pm - 6 pm",
+                    "days": "Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1200",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "HAEMATO  ONCOLOGY",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Rahul Naithani",
+            "echs_cghs": "YES",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Chief - Hematology Oncology & Bone Marrow Transplant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am to 4 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 2000",
+            "coordinator_name": "Mr Daharmveer",
+            "coordinator_contact": "92202 27891",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Head and Neck Surgery ONCOLOGY",
+            "echs_cghs": "Head and Neck Surgery ONCOLOGY",
+            "panel_timing": "Head and Neck Surgery ONCOLOGY",
+            "designation": "Head and Neck Surgery ONCOLOGY",
+            "appointment_given_by": "Head and Neck Surgery ONCOLOGY",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "Head and Neck Surgery ONCOLOGY",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Biswajyoti Hazarika",
+            "echs_cghs": "YES",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Chief- Head & Neck (Surgical Oncology)",
+            "appointment_given_by": "Coordinator",
+            "timing": [
+                {
+                    "time": "9 am - 6 pm",
+                    "days": "Tue ,Wed, Thu & Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1600",
+            "coordinator_name": "Ms. Ayesha Maity",
+            "coordinator_contact": "9711209410",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "Infectious Diseases",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Radhika Sarda",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Associate Consultant",
+            "appointment_given_by": "Call center",
+            "timing": [
+                {
+                    "time": "11 am - 2 PM",
+                    "days": "Mon - Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 700",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        }
+    ],
+    "Medical Oncology": [
+        {
+            "consultant_name": "Dr Lalit Kumar",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Chairperson Oncology & BMT",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9:00 am -  1 pm",
+                    "days": "Mon-Sat (Except Fridays)"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1200",
+            "coordinator_name": "Sarvesh",
+            "coordinator_contact": "8929637804",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Mukesh Patekar",
+            "echs_cghs": "YES",
+            "panel_timing": "Tue & Fri- 2 PM to 3 PM",
+            "designation": "Unit Head Medical Oncology",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am - 4 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "",
+            "coordinator_contact": "7303855101",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr.Priya Tiwari",
+            "echs_cghs": "YES",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Head-Medical Oncology",
+            "appointment_given_by": "Call Center (coordinator  for panel patient)",
+            "timing": [
+                {
+                    "time": "9 am - 4 pm",
+                    "days": "Mon - Fri"
+                },
+                {
+                    "time": "9 am -  2 pm",
+                    "days": "Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Ms. Arti",
+            "coordinator_contact": "8130128241",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Shekhar Anand",
+            "echs_cghs": "Team Doctor",
+            "panel_timing": "",
+            "designation": "Associate Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "5 pm - 8 pm",
+                    "days": "Tue"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1000",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "Mental Health / PSYCHOLOGY",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Puneet  Dwevedi",
+            "echs_cghs": "NO",
+            "panel_timing": "ECHS/CGHS/PSU/CORPORATE \nNothing is covered",
+            "designation": "Chief",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10:00 am - 2:00 pm\nThu till 01:00 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1800",
+            "coordinator_name": "Jatin",
+            "coordinator_contact": "7669288970",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Chhaya Sinha Goel",
+            "echs_cghs": "NO",
+            "panel_timing": "ECHS/CGHS/PSU/CORPORATE \nNothing is covered",
+            "designation": "Co-Head Psychological Services",
+            "appointment_given_by": "Coordinator",
+            "timing": [
+                {
+                    "time": "9:00 am - 12:00 pm",
+                    "days": "Mon & Wed"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 3500",
+            "coordinator_name": "Jatin",
+            "coordinator_contact": "7669288970",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr.Chandrima Misra Mukherjee",
+            "echs_cghs": "NO",
+            "panel_timing": "ECHS/CGHS/PSU/CORPORATE \nNothing is covered",
+            "designation": "Co-Head Psychological Services",
+            "appointment_given_by": "Coordinator",
+            "timing": [
+                {
+                    "time": "9 am – 2 pm",
+                    "days": "Tue & Thu"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 3500",
+            "coordinator_name": "Jatin",
+            "coordinator_contact": "7669288970",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Deeksha Kalra",
+            "echs_cghs": "NO",
+            "panel_timing": "ECHS/CGHS/PSU/CORPORATE \nNothing is covered",
+            "designation": "Attending Consultant (PSYCHIATRY)",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "2:30 pm - 5 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Jatin",
+            "coordinator_contact": "7669288970",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Komal Manshani",
+            "echs_cghs": "NO",
+            "panel_timing": "ECHS/CGHS/PSU/CORPORATE \nNothing is covered",
+            "designation": "Associate Consultant - Psychologist",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10:00 - 2:00 pm",
+                    "days": "Mon, Tue, Fri & Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 2500",
+            "coordinator_name": "Jatin",
+            "coordinator_contact": "7669288970",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Namrata Mahajan",
+            "echs_cghs": "NO",
+            "panel_timing": "ECHS/CGHS/PSU/CORPORATE \nNothing is covered",
+            "designation": "Clinical Psychologist (Child behaviour Counselling)",
+            "appointment_given_by": "Coordinator",
+            "timing": [
+                {
+                    "time": "10  am - 1 pm",
+                    "days": "Mon"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 2500",
+            "coordinator_name": "Jatin",
+            "coordinator_contact": "7669288970",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Jasmine Arora",
+            "echs_cghs": "NO",
+            "panel_timing": "ECHS/CGHS/PSU/CORPORATE \nNothing is covered",
+            "designation": "Clinical Psychologist",
+            "appointment_given_by": "Coordinator",
+            "timing": [
+                {
+                    "time": "10 am – 2 pm",
+                    "days": "Wed & Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 2500",
+            "coordinator_name": "Jatin",
+            "coordinator_contact": "7669288970",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Nikita Doot",
+            "echs_cghs": "NO",
+            "panel_timing": "ECHS/CGHS/PSU/CORPORATE \nNothing is covered",
+            "designation": "Visiting consultant (PSYCHIATRY)",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "5 pm – 7 pm",
+                    "days": "Mon, Wed & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Jatin",
+            "coordinator_contact": "7669288970",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Ankur Singh Kapur",
+            "echs_cghs": "NO",
+            "panel_timing": "ECHS/CGHS/PSU/CORPORATE \nNothing is covered",
+            "designation": "Clinical Pyschology",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "2pm - 6 pm",
+                    "days": "Thur & Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 2000",
+            "coordinator_name": "Jatin",
+            "coordinator_contact": "7669288970",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Ms. Shweta Puri",
+            "echs_cghs": "NO",
+            "panel_timing": "ECHS/CGHS/PSU/CORPORATE \nNothing is covered",
+            "designation": "Councelling Psychologist",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "4 pm – 6 pm",
+                    "days": "Tue &Thur"
+                },
+                {
+                    "time": "10 am – 2 pm",
+                    "days": "Sun"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 2000",
+            "coordinator_name": "Jatin",
+            "coordinator_contact": "7669288970",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Ms. Vandita Sharma",
+            "echs_cghs": "NO",
+            "panel_timing": "ECHS/CGHS/PSU/CORPORATE \nNothing is covered",
+            "designation": "Clinical Pyschology",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am – 5 pm",
+                    "days": "Wed & Sun"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 2000",
+            "coordinator_name": "Jatin",
+            "coordinator_contact": "7669288970",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Ms. Arzoo Wadhwan",
+            "echs_cghs": "NO",
+            "panel_timing": "ECHS/CGHS/PSU/CORPORATE \nNothing is covered",
+            "designation": "Clinical Psychologist",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "2 pm - 6 pm",
+                    "days": "Tue"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 2000",
+            "coordinator_name": "Jatin",
+            "coordinator_contact": "7669288970",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Ms Rhea Dhir",
+            "echs_cghs": "NO",
+            "panel_timing": "ECHS/CGHS/PSU/CORPORATE \nNothing is covered",
+            "designation": "Clinical Psychologist",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "2 pm – 6 pm",
+                    "days": "Mon & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Jatin",
+            "coordinator_contact": "7669288970",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Aditi",
+            "echs_cghs": "NO",
+            "panel_timing": "ECHS/CGHS/PSU/CORPORATE \nNothing is covered",
+            "designation": "",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "2 pm – 6 pm",
+                    "days": "Thu"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 2000",
+            "coordinator_name": "Jatin",
+            "coordinator_contact": "7669288970",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Paramvir Singh",
+            "echs_cghs": "NO",
+            "panel_timing": "ECHS/CGHS/PSU/CORPORATE \nNothing is covered",
+            "designation": "",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "6 pm – 7:30 pm",
+                    "days": "Tue, Thu & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Jatin",
+            "coordinator_contact": "7669288970",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Suchitra Shukla",
+            "echs_cghs": "NO",
+            "panel_timing": "ECHS/CGHS/PSU/CORPORATE \nNothing is covered",
+            "designation": "",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "9 pm – 2 pm",
+                    "days": "Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 3000",
+            "coordinator_name": "Jatin",
+            "coordinator_contact": "7669288970",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Dharna Chaturvedi",
+            "echs_cghs": "NO",
+            "panel_timing": "ECHS/CGHS/PSU/CORPORATE \nNothing is covered",
+            "designation": "",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "2 pm – 6 pm",
+                    "days": "Mon & Thu"
+                },
+                {
+                    "time": "10 pm – 2 pm",
+                    "days": "Wed"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Jatin",
+            "coordinator_contact": "7669288970",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Ms Keshav Sharma",
+            "echs_cghs": "NO",
+            "panel_timing": "ECHS/CGHS/PSU/CORPORATE \nNothing is covered",
+            "designation": "",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "2 pm – 6 pm",
+                    "days": "Wed & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 2500",
+            "coordinator_name": "Jatin",
+            "coordinator_contact": "7669288970",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Ms Prerna Sethi Mishra",
+            "echs_cghs": "NO",
+            "panel_timing": "ECHS/CGHS/PSU/CORPORATE \nNothing is covered",
+            "designation": "",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "3 pm – 6 pm",
+                    "days": "Wed & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 2000",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "INTERVENTIONAL RADIOLOGY",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Rajiv Sharma",
+            "echs_cghs": "YES",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Consultant - Interventional Radiology",
+            "appointment_given_by": "Coordinator",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1400",
+            "coordinator_name": "Mr. Devender",
+            "coordinator_contact": "8929281523",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "LIVER TRANSPLANT",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Giriraj/Dr. Shyam",
+            "echs_cghs": "YES",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Joint Chief - Liver Transplant & Sr. Consultant - GI & HPB Surgery",
+            "appointment_given_by": "Coordinator",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1600",
+            "coordinator_name": "Ms Prinu",
+            "coordinator_contact": "9716811113",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "NEPHROLOGY",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Manju Aggrwal",
+            "echs_cghs": "YES",
+            "panel_timing": "Mon, Wed & Fri - 3 PM to 4 PM",
+            "designation": "Chairperson- Unit - I",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "1 pm - 4 pm",
+                    "days": "Mon, & Fri"
+                },
+                {
+                    "time": "10 am- 2 pm",
+                    "days": "Tue, Wed & Thu"
+                },
+                {
+                    "time": "10 am- 1 pm",
+                    "days": "Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1850",
+            "coordinator_name": "Mr Gopal",
+            "coordinator_contact": "8860612211",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr L K Tripathi",
+            "echs_cghs": "YES",
+            "panel_timing": "Mon to Sat - 2:30  PM to 3:30 PM",
+            "designation": "Head - Unit - II",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "11:30 am - 3:30 pm",
+                    "days": "Mon - Sat (Except Fridays)"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1850",
+            "coordinator_name": "Ms. Apurva Rekhi",
+            "coordinator_contact": "9355623425",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Gaurav Singhal",
+            "echs_cghs": "YES",
+            "panel_timing": "Mon to Sat - 2:30  PM to 3:30 PM",
+            "designation": "Associate Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "3 PM - 5 PM",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1200",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "NEUROLOGY",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Sumit Singh",
+            "echs_cghs": "Share the number of coordinator",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Director- Neurology",
+            "appointment_given_by": "Coordinator For Panel Patients",
+            "timing": [
+                {
+                    "time": "12:00 pm -4:30 pm",
+                    "days": "Mon, Tue Thur & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Team Billing - Rs 1600",
+            "coordinator_name": "Ms. Mamta",
+            "coordinator_contact": "9910094615",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Sameer Arora",
+            "echs_cghs": "YES",
+            "panel_timing": "4 PM to 5 PM",
+            "designation": "Sr. Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "12:00 pm -5:00 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Team Billing - Rs 1600",
+            "coordinator_name": "Ms. Mamta",
+            "coordinator_contact": "9910094615",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Mohit Anand",
+            "echs_cghs": "YES",
+            "panel_timing": "3 PM to 4 PM",
+            "designation": "Associate Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "1 pm - 4 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Team Billing - Rs 1600",
+            "coordinator_name": "Ms. Mamta",
+            "coordinator_contact": "9910094615",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Vivek Barun",
+            "echs_cghs": "YES",
+            "panel_timing": "3 PM to 4 PM",
+            "designation": "Consultant (Neurology & Epilepsy)",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "1 pm - 4 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Team Billing - Rs 1600",
+            "coordinator_name": "Ms. Mamta",
+            "coordinator_contact": "9910094615",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Neelam Mishra",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Neuropsychologist- Neurology",
+            "appointment_given_by": "Coordinator",
+            "timing": [
+                {
+                    "time": "11 am - 4:30 pm",
+                    "days": "Wed & Thur"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Team Billing - Rs 1600",
+            "coordinator_name": "Ms. Mamta",
+            "coordinator_contact": "9910094615",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "NEURO SURGERY",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Aditya Gupta",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Chief - Neuro Surgery",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am- 12 pm & 1 pm -4 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Team Billing - Rs 1400",
+            "coordinator_name": "Mrs. Sunita Gauni",
+            "coordinator_contact": "8800404999",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Pawan Goyal",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Consultant- Neuro Surgery",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "12 pm - 1:30 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Team Billing - Rs 1400",
+            "coordinator_name": "Mrs. Sunita Gauni",
+            "coordinator_contact": "8800404999",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Sanjeev Srivastava",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Consultant - Neurosurgery",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "12 pm - 1 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Team Billing - Rs 1400",
+            "coordinator_name": "Mrs. Sunita Gauni",
+            "coordinator_contact": "8800404999",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Anuvrat Sinha",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "12 pm - 1 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Team Billing - Rs 1400",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr S K Rajan",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Associate Chief -(Neurosurgery & Head Spine Neurosurgery)",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9 am - 4 pm",
+                    "days": "Mon, Wed,Thur Fri & Sat"
+                },
+                {
+                    "time": "9 am - 5:30 pm",
+                    "days": "Tue"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Team Billing - Rs 1400",
+            "coordinator_name": "Mr Parveen",
+            "coordinator_contact": "9716837074 / 9810521279",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Nuerosurgery Team",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Classified Specialist",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "5 pm - 8 pm",
+                    "days": "Mon - Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1000",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "NEURO INTERVENSION",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Tariq Matin",
+            "echs_cghs": "Share the number of coordinator",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Chief  Neurointerventional Surgery",
+            "appointment_given_by": "Coordinator",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1200",
+            "coordinator_name": "Mr. Aniket",
+            "coordinator_contact": "7011786792",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Devasheesh Kamra",
+            "echs_cghs": "Share the number of coordinator",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Consultant",
+            "appointment_given_by": "Coordinator",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1200",
+            "coordinator_name": "Mr. Aniket",
+            "coordinator_contact": "7011786792",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Lt. Col. Dr. Mukesh Kumar",
+            "echs_cghs": "Share the number of coordinator",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Additional Consultant",
+            "appointment_given_by": "Coordinator",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1200",
+            "coordinator_name": "Mr. Aniket",
+            "coordinator_contact": "7011786792",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "OBS & GYNAE",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr.Nutan Aggarwal",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Chairperson & DNB Program Director - Obs & Gynae",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "1 pm - 3 pm",
+                    "days": "Mon - Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Ms. Divya",
+            "coordinator_contact": "7982966915",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Renu Raina Sehgal",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Chairperson - Obs & Gynae",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am - 2 pm",
+                    "days": "Mon & Fri"
+                },
+                {
+                    "time": "10 am - 4 pm",
+                    "days": "Tue & Thu"
+                },
+                {
+                    "time": "10 am - 1 pm",
+                    "days": "Wed"
+                },
+                {
+                    "time": "9:30 am - 4 pm",
+                    "days": "Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1600",
+            "coordinator_name": "Ms Geeta",
+            "coordinator_contact": "8586930138",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Manavita Mahajan",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Chief & Coordinator Academics",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "12 PM - 2 PM",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1700",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Nidhi Rajotia Goel",
+            "echs_cghs": "YES",
+            "panel_timing": "Thu - 8 am to 10 am",
+            "designation": "Sr. Consultant - Obs & Gynae",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9 AM - 2 PM",
+                    "days": "Mon, Wed & Sat"
+                },
+                {
+                    "time": "9 AM - 4 PM",
+                    "days": "Tue"
+                },
+                {
+                    "time": "8 AM - 2 PM",
+                    "days": "Thu"
+                },
+                {
+                    "time": "8 AM - 4 PM",
+                    "days": "Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1300",
+            "coordinator_name": "Ms. Anushka Gupta",
+            "coordinator_contact": "9716822228",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Deepa Maheshwari",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Sr. Consultant - Obs & Gynae",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9 AM  - 6 PM",
+                    "days": "Mon"
+                },
+                {
+                    "time": "10 AM - 4 PM",
+                    "days": "Tue & Thu"
+                },
+                {
+                    "time": "9 AM  -  8 PM",
+                    "days": "Wed & Sat"
+                },
+                {
+                    "time": "10 AM   - 6 PM",
+                    "days": "Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1400",
+            "coordinator_name": "Ms. Anku",
+            "coordinator_contact": "8377871449",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Himani Kundoo",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Consultatnt",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "4 Pm - 8 Pm",
+                    "days": "Wed & Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs. 1000",
+            "coordinator_name": "Ms. Anku",
+            "coordinator_contact": "8377871449",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Priyanka Mishra",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 AM - 12 PM",
+                    "days": "Mon, Tue, Thu, Fri & Sat"
+                },
+                {
+                    "time": "10 AM  - 12 AM\n4 PM - 6 PM",
+                    "days": "Wed"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1400",
+            "coordinator_name": "Gynae Nursing OPD",
+            "coordinator_contact": "7040",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Rama Yadav",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "2 PM - 3:45 PM",
+                    "days": "Mon, Wed & Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs. 700",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr.Renu/Dr Nidhi Jain/Dr Megha",
+            "echs_cghs": "YES",
+            "panel_timing": "Fri  - 2 PM - 4 PM",
+            "designation": "Unit- Head",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "4 pm - 6 pm",
+                    "days": "Mon"
+                },
+                {
+                    "time": "2 PM - 4 PM",
+                    "days": "Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1600",
+            "coordinator_name": "Ms. Geeta",
+            "coordinator_contact": "8586930138",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Nidhi Jain",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Sr. Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "8 am - 10 am",
+                    "days": "Mon, Tue & Sat"
+                },
+                {
+                    "time": "2 am - 4 pm",
+                    "days": "Wed"
+                },
+                {
+                    "time": "4 Pm - 6 Pm",
+                    "days": "Thu"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1600",
+            "coordinator_name": "Ms. Geeta",
+            "coordinator_contact": "8586930138",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Megha Pahwa",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Classified Specialist",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "5 pm - 8 pm",
+                    "days": "Mon"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1000",
+            "coordinator_name": "Ms. Geeta",
+            "coordinator_contact": "8586930138",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Seerat Sandhu",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Classified Specialist",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "5 pm - 8 pm",
+                    "days": "Tue, Thu & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1000",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Veena Bhat",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "(Director Obstetrics & Gynaecology) Visiting Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "12 pm - 4 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1600",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Pooja Bhatia Marwaha",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Consultant",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "10 Am - 12 Pm\n1 Pm - 5 Pm\n8 Am - 2 Pm\n2 Pm - 4 Pm",
+                    "days": "Mon\nWed\nFri\nSat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Ashima Gogia",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Consultant",
+            "appointment_given_by": "Confirm with the doctor",
+            "timing": [
+                {
+                    "time": "2 pm - 4 pm",
+                    "days": "Tue & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1300",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Asha Sharma",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Visiting Consultant",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "4 pm - 6 pm",
+                    "days": "Mon, Wed & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1300",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Neha Gupta",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Consultant",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "08:30 Am - 10 Am\n2 Pm - 4 Pm\n2 Pm - 8 Pm\n8 Am - 10 Am",
+                    "days": "Mon\nWed\nThu\nFri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Renu Mathur",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Consultant",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "10 AM - 11 : 45 AM",
+                    "days": "Tue , Thu , & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1200",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Preeti Pahwa",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "12 Pm - 2 Pm",
+                    "days": "Mon"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1000",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Urvashi Rathee",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Sr Consultant",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "08 Am -10 Am",
+                    "days": "Tue , Wed, Thu , & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Veenu Agarwal",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "2 Pm - 4 Pm\n6 Pm - 8 Pm\n2 Pm - 6 Pm\n8 Am - 6 Pm",
+                    "days": "Mon\nThu\nFri\nSat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "OPHTHALMOLOGY",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Vishal Arora",
+            "echs_cghs": "YES",
+            "panel_timing": "First 6 appointments Mon to Fri",
+            "designation": "Head",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "11 am to 3 pm",
+                    "days": "Mon & Tue"
+                },
+                {
+                    "time": "10 am to 3 pm",
+                    "days": "Wed, Thu & Sat"
+                },
+                {
+                    "time": "12 am to 3 pm",
+                    "days": "Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Ms. Minakshi",
+            "coordinator_contact": "8860634673",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. D.K. Mehta",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Visiting Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9 am - 12 pm",
+                    "days": "Wed &Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1400",
+            "coordinator_name": "Ms. Minakshi",
+            "coordinator_contact": "8860634673",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Nidhi Chopra",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Visiting Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "3:30 pm - 5 pm",
+                    "days": "Wed"
+                },
+                {
+                    "time": "3 pm - 5 pm",
+                    "days": "Fri"
+                },
+                {
+                    "time": "2 pm - 4 pm",
+                    "days": "Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1400",
+            "coordinator_name": "Ms. Minakshi",
+            "coordinator_contact": "8860634673",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Srilathaa Gunasekaran",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Sr. Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "12:00 pm - 2:00 pm",
+                    "days": "Tue & Fri"
+                },
+                {
+                    "time": "2 PM - 4 PM",
+                    "days": "Wed"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1300",
+            "coordinator_name": "Ms. Minakshi",
+            "coordinator_contact": "8860634673",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Indrish Bhatia",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Visiting Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9 AM - 1 PM",
+                    "days": "Mon & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1400",
+            "coordinator_name": "Ms. Minakshi",
+            "coordinator_contact": "8860634673",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Tripti Saraogi Gupta",
+            "echs_cghs": "YES",
+            "panel_timing": "2 PM to 2:45 PM",
+            "designation": "",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "2 PM - 4 PM",
+                    "days": "Tue & Thu"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1400",
+            "coordinator_name": "Ms. Minakshi",
+            "coordinator_contact": "8860634673",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr.Saurbhi Khurana",
+            "echs_cghs": "YES",
+            "panel_timing": "9 AM to 9:45 AM",
+            "designation": "Courtesy Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9 am - 10:30 am",
+                    "days": "Mon & Thur"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1400",
+            "coordinator_name": "Ms. Minakshi",
+            "coordinator_contact": "8860634673",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Digvijay Singh",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Squint and Glaucoma Specialist",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "2:30 Pm - 3:30 Pm",
+                    "days": "Thu"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1000",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "ORTHOPAEDICS",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Inderpreet Singh Oberoi",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Chairperson - Orthopaedics Program",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "11 am - 2 pm",
+                    "days": "Mon- Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Mr Prabhu Nand Nirala",
+            "coordinator_contact": "9810516701 / 9810646442",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Devendra Solanki",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Unit Head - Orthopaedics (Unit I)",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "11 am - 2 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1400",
+            "coordinator_name": "Mr Prabhu Nand Nirala",
+            "coordinator_contact": "9810516701 / 9810646442",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Vivek Vaibhav",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Associate Consultant - Orthopaedics (Unit I)",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9 am -11 am & 2pm - 4 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1300",
+            "coordinator_name": "Mr Prabhu Nand Nirala",
+            "coordinator_contact": "9810516701 / 9810646442",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Vipin Maheshwari",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Sr. Consultant - Orthopaedics (Unit II)",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am - 5 pm",
+                    "days": "Mon"
+                },
+                {
+                    "time": "10 am - 4 pm\n9 Am - 4 PM",
+                    "days": "Tue-Fri\nSat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1300",
+            "coordinator_name": "Mr. Gaurav",
+            "coordinator_contact": "9711450959",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Sandeep Chauhan",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Unit Head - Orthopaedics (Unit III)",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am - 2 pm",
+                    "days": "Mon, Wed,Thu, Fri & Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1400",
+            "coordinator_name": "Mr Kalpeshwar",
+            "coordinator_contact": "8860634671",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Gajanand Yadav",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Consultant - Orthopaedics (Unit III)",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 AM - 4 PM",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1000",
+            "coordinator_name": "Mr Kalpeshwar",
+            "coordinator_contact": "8860634671",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Ravi Sauhta",
+            "echs_cghs": "YES",
+            "panel_timing": "Mon to Sat - 1 PM to 2 PM",
+            "designation": "Chief & HOD - Orthopedic & Joint Replacement Orthopedic - Unit VI",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am - 2 pm",
+                    "days": "Mon - Sat  (Except Alternate Tuesday)"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Ms. Kanika",
+            "coordinator_contact": "9716837018",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Devender Yadav",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots\n(No Appointment on Friday)",
+            "designation": "Sr. Consultant - Orthopedics (Unit- VI)",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am - 2 pm (Fri- 4-7)",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "No Appointment on Friday",
+            "fee": "Rs 1300",
+            "coordinator_name": "Ms. Kanika",
+            "coordinator_contact": "9716837018",
+            "notes": "",
+            "restrictions": "No Appointment on Friday"
+        },
+        {
+            "consultant_name": "Dr. Ramkinkar Jha",
+            "echs_cghs": "YES",
+            "panel_timing": "Mon to Sat  9am -11 am & 3 pm - 5 pm",
+            "designation": "Chief and Unit Head - Orthopedics - Unit III",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am - 2 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1400",
+            "coordinator_name": "Mr Anil Negi",
+            "coordinator_contact": "8287603610",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Mohd Irfan Banday",
+            "echs_cghs": "YES",
+            "panel_timing": "Mon to Sat  9am -11 am & 3 pm - 5 pm",
+            "designation": "Consultant  - Orthopedics - Unit III",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am - 5 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1400",
+            "coordinator_name": "Mr Anil Negi",
+            "coordinator_contact": "8287603610",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Sunil Marwah",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Visiting Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "8 am - 10 am",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1400",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "Nuclear Medicine",
+            "timing": [
+                {
+                    "time": "Consultant's Name",
+                    "days": "Consultant's Name"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Noaline Sinha",
+            "echs_cghs": "Share the number of coordinator",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Head - Nuclear Medicine",
+            "appointment_given_by": "Coordinator",
+            "timing": [
+                {
+                    "time": "11 am to 2 pm",
+                    "days": "Mon - Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1400",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "PAEDIATRICS",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Rajiv Chhabra",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Head & Consultant - Paediatrics & Neonatology",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9 AM - 1 PM",
+                    "days": "Mon- Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1300",
+            "coordinator_name": "New tower Reception",
+            "coordinator_contact": "4020",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Prabhat Maheshwari",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Head – PICU & NICU",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am - 2 pm",
+                    "days": "Mon- Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1300",
+            "coordinator_name": "New tower Reception",
+            "coordinator_contact": "4020",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Hemant Gogia",
+            "echs_cghs": "NO",
+            "panel_timing": "Ask patient to visit the App",
+            "designation": "Sr.Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "12:10 PM - 3:10 PM",
+                    "days": "Mon- Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1200",
+            "coordinator_name": "New tower Reception",
+            "coordinator_contact": "4020",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Padam Yadav",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "11 am - 6 pm",
+                    "days": "Mon- Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1200",
+            "coordinator_name": "New tower Reception",
+            "coordinator_contact": "4020",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Nikhita Sawhney",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Associate Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "4 PM to 6 PM",
+                    "days": "Mon- Sat"
+                },
+                {
+                    "time": "11 AM to 1 PM",
+                    "days": "Sunday"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1000",
+            "coordinator_name": "New tower Reception",
+            "coordinator_contact": "4020",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Shiwani Mangla",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Classified Specialist",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "5 pm - 8 pm",
+                    "days": "Mon - Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1000",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        }
+    ],
+    "Paediatrics Endocrinology": [
+        {
+            "consultant_name": "Dr. Sumeet Arora",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Consultant - Paediatric Endocrinology",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9 am - 11:30 am",
+                    "days": "Mon - Sat (Except Thursday)"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1600",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Paediatric Rheumatology",
+            "echs_cghs": "Paediatric Rheumatology",
+            "panel_timing": "Paediatric Rheumatology",
+            "designation": "Paediatric Rheumatology",
+            "appointment_given_by": "Paediatric Rheumatology",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "Paediatric Rheumatology",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Anju Singh",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Paediatric Rheumatology",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "11am - 2 pm",
+                    "days": "Mon- Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Consultant's Name",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Designation",
+            "appointment_given_by": "PAEDIATRIC GASTRO",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Sakshi Karkra",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Unit Head",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "11 am - 4 pm",
+                    "days": "Mon - Fri"
+                },
+                {
+                    "time": "10:00 am - 1 pm",
+                    "days": "Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Ms Puja Srivastava",
+            "coordinator_contact": "9716122250",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Meghna Jain",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Attending Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "4 pm -5 pm",
+                    "days": "Mon,Wed & Fri"
+                },
+                {
+                    "time": "2 pm - 4 pm",
+                    "days": "Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1000",
+            "coordinator_name": "Ms Puja Srivastava",
+            "coordinator_contact": "9716122250",
+            "notes": "",
+            "restrictions": null
+        }
+    ],
+    "Paediatric Cardiology": [
+        {
+            "consultant_name": "Dr Nidhi Rawal",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Head",
+            "appointment_given_by": "Coordinator",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1400",
+            "coordinator_name": "Bhavna",
+            "coordinator_contact": "8586928922",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Anurakhi Dev Singhla",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "",
+            "appointment_given_by": "Coordinator",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1300",
+            "coordinator_name": "Bhavna",
+            "coordinator_contact": "8586928922",
+            "notes": "",
+            "restrictions": null
+        }
+    ],
+    "Paediatric Cardiac Surgery": [
+        {
+            "consultant_name": "Dr Aseem R Srivastava",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Head - Paediatric Cardiac Surgery",
+            "appointment_given_by": "Coordinator",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Bhavna",
+            "coordinator_contact": "8586928922",
+            "notes": "",
+            "restrictions": null
+        }
+    ],
+    "Paediatric Surgery": [
+        {
+            "consultant_name": "Dr Nitin Goel",
+            "echs_cghs": "NO",
+            "panel_timing": "Ask patient to visit the App",
+            "designation": "Sr. Consultant – Paediatric surgery",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10:30 am - 12:45 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1300",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        }
+    ],
+    "Paediatric Neurology": [
+        {
+            "consultant_name": "Dr. Ajit Singh Baghela",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Associate Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "11 am - 3 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        }
+    ],
+    "Paediatric Nephrology": [
+        {
+            "consultant_name": "Dr. Sidharth Kumar Sethi",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "Visiting Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "3 Pm - 6 pm",
+                    "days": "Mon, Wed & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "PAEDIATRIC Orthopedic",
+            "echs_cghs": "PAEDIATRIC Orthopedic",
+            "panel_timing": "PAEDIATRIC Orthopedic",
+            "designation": "PAEDIATRIC Orthopedic",
+            "appointment_given_by": "PAEDIATRIC Orthopedic",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "PAEDIATRIC Orthopedic",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Sanjay Sarup",
+            "echs_cghs": "Share the number of coordinator",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Head – Othopedics (Unit-II) and Director – Paediatric Orthopedics & Spine Surgery",
+            "appointment_given_by": "Coordinator",
+            "timing": [
+                {
+                    "time": "8:30 am - 11 am",
+                    "days": "Mon & Fri"
+                },
+                {
+                    "time": "2 pm - 4 pm",
+                    "days": "Tue"
+                },
+                {
+                    "time": "8:30 am - 10 am",
+                    "days": "Wed, Thur & Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Ms.Elizabeth",
+            "coordinator_contact": "9810336332",
+            "notes": "",
+            "restrictions": null
+        }
+    ],
+    "Pain Medicine / Pain Clinic": [
+        {
+            "consultant_name": "Dr Ashu Kumar Jain/ Dr Mohit",
+            "echs_cghs": "Share the number of coordinator",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "",
+            "appointment_given_by": "Coodinator",
+            "timing": [
+                {
+                    "time": "10:30 am - 3:30 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1400",
+            "coordinator_name": "Ms. Mansi",
+            "coordinator_contact": "8586931722",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Ashu Kumar Jain",
+            "echs_cghs": "Share the number of coordinator",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "",
+            "appointment_given_by": "Coodinator",
+            "timing": [
+                {
+                    "time": "10:30 am - 3:30 pm",
+                    "days": "Wed"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1400",
+            "coordinator_name": "Ms. Mansi",
+            "coordinator_contact": "8586931722",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Mohit Gupta",
+            "echs_cghs": "Share the number of coordinator",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "",
+            "appointment_given_by": "Coodinator",
+            "timing": [
+                {
+                    "time": "5 pm - 8 pm",
+                    "days": "Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1000",
+            "coordinator_name": "Ms. Mansi",
+            "coordinator_contact": "8586931722",
+            "notes": "",
+            "restrictions": null
+        }
+    ],
+    "Plastic Surgery": [
+        {
+            "consultant_name": "Dr. Pradeep Kumar Singh",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Head - Cosmetic & Plastic Surgery",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9 AM - 2 PM",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs. 1500",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Ankur Bhatia",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "2 PM - 4 PM",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs. 1200",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        }
+    ],
+    "Pulmonology": [
+        {
+            "consultant_name": "Dr. Shweta Bansal",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Sr. Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am - 4 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Mr Sanjay",
+            "coordinator_contact": "9716122278",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Shweta / Dr Ajit",
+            "echs_cghs": "YES",
+            "panel_timing": "As per eHIS slots",
+            "designation": "",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9:30 am - 4:30 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Mr Sanjay",
+            "coordinator_contact": "9716122278",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr.Arun Chowdary Kotaru",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10:30 am - 5 pm",
+                    "days": "Mon, Wed & Fri"
+                },
+                {
+                    "time": "9 am - 4 PM",
+                    "days": "Tue, Thur & Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Mr Sushil",
+            "coordinator_contact": "8750115114",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Arun/ Dr Pawny",
+            "echs_cghs": "YES",
+            "panel_timing": "Mon, Wed & Fri   8:30 - 10:30",
+            "designation": "Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "8:30 am - 10:30 am",
+                    "days": "Mon, Wed & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Mr Sushil",
+            "coordinator_contact": "8750115114",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Minakshi",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "5 pm - 8 pm",
+                    "days": "Mon  & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1000",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        }
+    ],
+    "Physiotherapy": [
+        {
+            "consultant_name": "Dr Amritanshu Kumar",
+            "echs_cghs": "YES",
+            "panel_timing": "Transfer it to the department",
+            "designation": "Executive",
+            "appointment_given_by": "LG Floor",
+            "timing": [
+                {
+                    "time": "12 pm - 1 pm",
+                    "days": "Tue & Wed"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1200",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Neelima Sewani",
+            "echs_cghs": "YES",
+            "panel_timing": "Transfer it to the department",
+            "designation": "Executive",
+            "appointment_given_by": "LG Floor",
+            "timing": [
+                {
+                    "time": "4 pm - 6 pm",
+                    "days": "Wed & Thur"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1200",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Sachin Seth",
+            "echs_cghs": "YES",
+            "panel_timing": "Transfer it to the department",
+            "designation": "Associate",
+            "appointment_given_by": "LG Floor",
+            "timing": [
+                {
+                    "time": "1 pm - 3 pm",
+                    "days": "Mon & Tue"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1200",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        }
+    ],
+    "Radiation Onclogy": [
+        {
+            "consultant_name": "Dr Subodh Chandra Pande",
+            "echs_cghs": "YES",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Chief - Radiation Oncology & Co-Chief - Cyberknife Centre",
+            "appointment_given_by": "Coordinator",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Ms Sukanya Kangsa Banik",
+            "coordinator_contact": "8860611660",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Kamal Verma",
+            "echs_cghs": "YES",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Sr.Consultant",
+            "appointment_given_by": "Coordinator",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Ms Sukanya Kangsa Banik",
+            "coordinator_contact": "8860611660",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Jayalakshmi",
+            "echs_cghs": "YES",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Sr. Consultant - Radiation Oncology & Cyber Knife Centre",
+            "appointment_given_by": "Coordinator",
+            "timing": [
+                {
+                    "time": "10 am - 2 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Mr Gaurav",
+            "coordinator_contact": "7290011529",
+            "notes": "",
+            "restrictions": null
+        }
+    ],
+    "Reproductive Medicine": [
+        {
+            "consultant_name": "Dr. Kiran Arora",
+            "echs_cghs": "NO",
+            "panel_timing": "Not Covered in Panel",
+            "designation": "Sr. Consultant - Reproductive Medicine",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "12 pm - 3 pm",
+                    "days": "Mon & Wed"
+                },
+                {
+                    "time": "9 am - 12 pm",
+                    "days": "Tue, Thur, Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 2150",
+            "coordinator_name": "Ms Shanti Sonali",
+            "coordinator_contact": "9718574008 / 9643565988",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Parul Prakash",
+            "echs_cghs": "NO",
+            "panel_timing": "Not Covered in Panel",
+            "designation": "Sr. Consultant - Reproductive Medicine",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am - 2 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Tinki",
+            "coordinator_contact": "9716122269",
+            "notes": "",
+            "restrictions": null
+        }
+    ],
+    "Rheumatology": [
+        {
+            "consultant_name": "Dr Sumeet Agrawal",
+            "echs_cghs": "NO",
+            "panel_timing": "Not Covered\nAsk patient to visit the App",
+            "designation": "Head- Rheumatology",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9 am - 5 pm",
+                    "days": "Mon- Sat (except Wed )"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1950",
+            "coordinator_name": "Mr. Ramji Dubey",
+            "coordinator_contact": "9582367556",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Spine Surgery",
+            "echs_cghs": "Spine Surgery",
+            "panel_timing": "Spine Surgery",
+            "designation": "Spine Surgery",
+            "appointment_given_by": "Spine Surgery",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "Spine Surgery",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Hitesh Garg",
+            "echs_cghs": "YES",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Head - Ortho Spine Surgery - Orthopaedics (Unit IV)",
+            "appointment_given_by": "Coordinator",
+            "timing": [
+                {
+                    "time": "11 am - 4 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Ms Lakshmi",
+            "coordinator_contact": "8377004016",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Dheeraj Bhateja",
+            "echs_cghs": "YES",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Associate Consultant - Orthopedics & Spine Surgery",
+            "appointment_given_by": "Coordinator",
+            "timing": [
+                {
+                    "time": "11 am - 4 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Ms Lakshmi",
+            "coordinator_contact": "8377004016",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Varun Khanna",
+            "echs_cghs": "YES",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Consultant - Orthopaedics",
+            "appointment_given_by": "Coordinator",
+            "timing": [
+                {
+                    "time": "9 Am - 6 Pm",
+                    "days": "Tue, Thu & Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Ms Lakshmi",
+            "coordinator_contact": "8377004016",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Sumit Kumar",
+            "echs_cghs": "YES",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Consultant - Orthopaedics",
+            "appointment_given_by": "Coordinator",
+            "timing": [
+                {
+                    "time": "9 Am - 11 Am\n4 Pm - 6 PM",
+                    "days": "Mon, Wed & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Ms Lakshmi",
+            "coordinator_contact": "8377004016",
+            "notes": "",
+            "restrictions": null
+        }
+    ],
+    "Surgical Oncology": [
+        {
+            "consultant_name": "Dr. Deepak Jha",
+            "echs_cghs": "YES",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Clinical Lead Breast Surgery & Sr. Consultant - Surgical Oncology Unit I",
+            "appointment_given_by": "Coordinator",
+            "timing": [
+                {
+                    "time": "10 am - 12 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 2100",
+            "coordinator_name": "Ms Shabana",
+            "coordinator_contact": "9643308056",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Praveen Yadav",
+            "echs_cghs": "YES",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Chief and Sr Consultant Thoracic Surgery and Surgical Oncology",
+            "appointment_given_by": "Coordinator",
+            "timing": [
+                {
+                    "time": "10 am - 12 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 2100",
+            "coordinator_name": "Ms Shabana",
+            "coordinator_contact": "9643308056",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr.Preeti Vijayakumaran",
+            "echs_cghs": "YES",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Consultant",
+            "appointment_given_by": "Coordinator",
+            "timing": [
+                {
+                    "time": "10 am - 4 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Ms Shabana",
+            "coordinator_contact": "9643308056",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Tapan Singh Chauhan",
+            "echs_cghs": "YES",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Associate Consultant - Surgical Oncology- Unit- 1",
+            "appointment_given_by": "Coordinator",
+            "timing": [
+                {
+                    "time": "10 am - 12 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1600",
+            "coordinator_name": "Ms Shabana",
+            "coordinator_contact": "9643308056",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Vartika Vishwani",
+            "echs_cghs": "YES",
+            "panel_timing": "Share the number of coordinator",
+            "designation": "Consultant",
+            "appointment_given_by": "",
+            "timing": [
+                {
+                    "time": "10 am - 4 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "Ms Shabana",
+            "coordinator_contact": "9643308056",
+            "notes": "",
+            "restrictions": null
+        }
+    ],
+    "Urology": [
+        {
+            "consultant_name": "Dr. S.V. Kotwal",
+            "echs_cghs": "YES",
+            "panel_timing": "Follow up patient only",
+            "designation": "Visiting Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "9 am - 10 am",
+                    "days": "Mon, Wed & Fri"
+                }
+            ],
+            "max_appointments_or_restrictions": "Follow up patient only",
+            "fee": "Rs 1850",
+            "coordinator_name": "None",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": "Follow up patient only"
+        },
+        {
+            "consultant_name": "Dr. Rajiv Yadav (Unit 1)",
+            "echs_cghs": "NO",
+            "panel_timing": "Ask patient to visit the App",
+            "designation": "Chairperson Urology and Head Urologic Oncology and Robotic Surgery",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "11 am - 3pm",
+                    "days": "Mon"
+                },
+                {
+                    "time": "11 am - 2 pm",
+                    "days": "Tue, Wed, Fri & Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1600",
+            "coordinator_name": "Mr Diwas",
+            "coordinator_contact": "9910081892",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Abhinandan (Unit 1)",
+            "echs_cghs": "YES",
+            "panel_timing": "Friday 3-4 PM",
+            "designation": "Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am - 4 pm",
+                    "days": "Mon - Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1300",
+            "coordinator_name": "Mr Diwas",
+            "coordinator_contact": "9910081892",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Varun Mittal (Unit 1)",
+            "echs_cghs": "YES",
+            "panel_timing": "Wednesday 1-2 PM",
+            "designation": "Head-Kidney Transplant and Associate Chief-Uro-Oncology and Robotic Surgery",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 am - 4 pm",
+                    "days": "Mon -Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1400",
+            "coordinator_name": "Mr Diwas",
+            "coordinator_contact": "9910081892",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Ankit Goel",
+            "echs_cghs": "YES",
+            "panel_timing": "Saturday 1-2 PM",
+            "designation": "Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "12 pm - 4 pm",
+                    "days": "Mon -Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1200",
+            "coordinator_name": "Mr Diwas",
+            "coordinator_contact": "9910081892",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Piyush Gupta",
+            "echs_cghs": "YES",
+            "panel_timing": "Tuesday 1-2 PM",
+            "designation": "Senior Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "12 pm - 4 pm",
+                    "days": "Mon -Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1300",
+            "coordinator_name": "Mr Diwas",
+            "coordinator_contact": "9910081892",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Kunal Vinayak",
+            "echs_cghs": "YES",
+            "panel_timing": "Thursday - 1 to 2",
+            "designation": "Associate Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "1 pm - 4 pm",
+                    "days": "Mon -Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1200",
+            "coordinator_name": "Mr Diwas",
+            "coordinator_contact": "9910081892",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Urology Team\n\nDr. Rajiv Yadav/Dr. Varun Mittal/Dr. Abhinandan Mukhopadhyay/Dr. Ankit Goel/Dr. Piyush Gupta/Dr. Kunal Vinayak(Urology Unit 1)",
+            "echs_cghs": "YES",
+            "panel_timing": "Monday 1-2 PM",
+            "designation": "",
+            "appointment_given_by": "Call Center",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "Mr Diwas",
+            "coordinator_contact": "9910081892",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Rajiv Goel",
+            "echs_cghs": "NO",
+            "panel_timing": "",
+            "designation": "Visiting Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "4 Pm to 6 Pm\n6 Pm to 8 Pm",
+                    "days": "Tue & Fri\nThu & Sat"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1000",
+            "coordinator_name": "Mr Diwas",
+            "coordinator_contact": "9910081892",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr. Karishma Thariani (Uro- Gynae)",
+            "echs_cghs": "NO",
+            "panel_timing": "Need to Confirm with the doctor",
+            "designation": "Consultant",
+            "appointment_given_by": "Call Center",
+            "timing": [
+                {
+                    "time": "10 AM - 5 PM",
+                    "days": "Thu"
+                }
+            ],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs. 2000",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Radiology",
+            "echs_cghs": "Radiology",
+            "panel_timing": "Radiology",
+            "designation": "Radiology",
+            "appointment_given_by": "Radiology",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "Radiology",
+            "coordinator_name": "Radiology",
+            "coordinator_contact": "Radiology",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "MRI",
+            "echs_cghs": "YES",
+            "panel_timing": "Mon to Sat, Maximum 2 Appointments(7 AM and 8 AM)",
+            "designation": "",
+            "appointment_given_by": "",
+            "timing": [],
+            "max_appointments_or_restrictions": "7 AM and 8 AM; Mon to Sat, Maximum 2 Appointments(7 AM and 8 AM)",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": "7 AM and 8 AM; Mon to Sat, Maximum 2 Appointments(7 AM and 8 AM)"
+        },
+        {
+            "consultant_name": "USG (Pregnancy)",
+            "echs_cghs": "YES",
+            "panel_timing": "Tue, Wed & Fri (12 to 2) will be done by Dr Aditi Dixit",
+            "designation": "",
+            "appointment_given_by": "",
+            "timing": [],
+            "max_appointments_or_restrictions": "12 to 2",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": "12 to 2"
+        }
+    ],
+    "Nic": [
+        {
+            "consultant_name": "ECHO",
+            "echs_cghs": "YES",
+            "panel_timing": "Mon-Sat,  3 PM to 5 PM",
+            "designation": "",
+            "appointment_given_by": "",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "(DSE) Dobutamine Stress Echocardiogram",
+            "echs_cghs": "YES",
+            "panel_timing": "Mon-Sat,  3 PM to 5 PM (2 Appontments only)",
+            "designation": "",
+            "appointment_given_by": "",
+            "timing": [],
+            "max_appointments_or_restrictions": "2 Appontments only; Mon-Sat, 3 PM to 5 PM (2 Appontments only)",
+            "fee": "",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": "2 Appontments only; Mon-Sat, 3 PM to 5 PM (2 Appontments only)"
+        },
+        {
+            "consultant_name": "Consultant - Homeopathic Medicine",
+            "echs_cghs": "Consultant - Homeopathic Medicine",
+            "panel_timing": "Consultant - Homeopathic Medicine",
+            "designation": "Consultant - Homeopathic Medicine",
+            "appointment_given_by": "Consultant - Homeopathic Medicine",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "Consultant - Homeopathic Medicine",
+            "coordinator_name": "Consultant - Homeopathic Medicine",
+            "coordinator_contact": "Consultant - Homeopathic Medicine",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Nalini Bajaj",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Consultant - Homeopathic Medicine",
+            "appointment_given_by": "Consultant - Homeopathic Medicine",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1600",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        },
+        {
+            "consultant_name": "Dr Vidhi Trikha",
+            "echs_cghs": "",
+            "panel_timing": "",
+            "designation": "Consultant - Homeopathic Medicine",
+            "appointment_given_by": "Consultant - Homeopathic Medicine",
+            "timing": [],
+            "max_appointments_or_restrictions": "",
+            "fee": "Rs 1500",
+            "coordinator_name": "",
+            "coordinator_contact": "",
+            "notes": "",
+            "restrictions": null
+        }
+    ]
+}
