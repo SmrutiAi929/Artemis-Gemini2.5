@@ -1,4 +1,7 @@
 websockets>=12.0
 google-auth>=2.23.0
 certifi>=2023.7.22
+python-dotenv>=1.0.0
+numpy>=1.24.0
+librosa>=0.10.0
 aiohttp>=3.8.0

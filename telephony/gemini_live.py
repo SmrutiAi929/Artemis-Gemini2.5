@@ -57,10 +57,17 @@ class GeminiLiveSession:
         }
         ssl_context = ssl.create_default_context(cafile=certifi.where())
 
-        # Use extra_headers for broad compatibility with websockets versions.
-        self._ws = await websockets.connect(
-            self.cfg.service_url, extra_headers=headers, ssl=ssl_context
-        )
+        # websockets 16.0 uses 'additional_headers' instead of 'extra_headers'
+        # Try both for compatibility
+        try:
+            self._ws = await websockets.connect(
+                self.cfg.service_url, additional_headers=headers, ssl=ssl_context
+            )
+        except TypeError:
+            # Fallback for older versions
+            self._ws = await websockets.connect(
+                self.cfg.service_url, extra_headers=headers, ssl=ssl_context
+            )
 
         # Send setup message
         setup_msg = {
