@@ -22,8 +22,8 @@ It is built around **Gemini Live** using the model:
 
 ### 2) Telephony WS service (`telephony/main.py`)
 - **Prod**: `0.0.0.0:8080/ws`
-- **Test**: `0.0.0.0:8081/wsNew1`
-- Accepts `/wsNew1?agent=spotlight` style query strings.
+- **Test**: `0.0.0.0:8085/ws`
+- Accepts `/ws?agent=spotlight` style query strings.
 
 For telephony details, see `telephony/README.md`.
 
@@ -50,7 +50,7 @@ Open `http://localhost:3001` and set:
 ```bash
 cd Kia-VA-G2.5/telephony
 python3 -m pip install -r requirements.txt
-GCP_PROJECT_ID=voiceagentprojects HOST=0.0.0.0 PORT=8081 WS_PATH=/wsNew1 python3 main.py
+GCP_PROJECT_ID=voiceagentprojects HOST=0.0.0.0 PORT=8085 WS_PATH=/ws python3 main.py
 ```
 
 ---
@@ -59,8 +59,8 @@ GCP_PROJECT_ID=voiceagentprojects HOST=0.0.0.0 PORT=8081 WS_PATH=/wsNew1 python3
 
 You can point the provider to either:
 
-- **Direct VM port (WS)**: `ws://<VM_IP>:8081/wsNew1?agent=spotlight`
-- **Via nginx (WSS)**: `wss://<telephony-domain>/wsNew1?agent=spotlight`
+- **Direct VM port (WS)**: `ws://<VM_IP>:8085/ws?agent=spotlight`
+- **Via nginx (WSS)**: `wss://<telephony-domain>/ws?agent=spotlight`
 
 > Use **WSS** if your provider requires TLS. If the provider can connect to a raw VM port, WS is simplest.
 
@@ -87,7 +87,7 @@ location = /geminiWs {
 }
 ```
 
-Telephony WSS termination (if used) is typically a separate server_name (example `ws-...`) that proxies to `127.0.0.1:8081`.
+Telephony WSS termination (if used) is typically a separate server_name (example `ws-...`) that proxies to `127.0.0.1:8085`.
 
 ---
 
@@ -96,7 +96,7 @@ Telephony WSS termination (if used) is typically a separate server_name (example
 On the VM, run these as services:
 
 - **UI + Gemini WS proxy**: `server.py` (HTTP 3001 + WS 9001)
-- **Telephony test**: `telephony/main.py` (WS 8081 `/wsNew1`)
+- **Telephony test**: `telephony/main.py` (WS 8085 `/ws`)
 - **Telephony prod**: `telephony/main.py` (WS 8080 `/ws`)
 
 If you already have unit files, keep them. If not, ask and we’ll generate the exact units for your VM paths.
