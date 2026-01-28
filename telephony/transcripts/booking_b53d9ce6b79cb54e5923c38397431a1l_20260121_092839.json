@@ -1,0 +1,16 @@
+{
+  "call_id": "b53d9ce6b79cb54e5923c38397431a1l",
+  "caller_phone": "08006187577",
+  "caller_name": "Nikita",
+  "patient_name": "Neha",
+  "patient_age": 5,
+  "patient_gender": "female",
+  "doctor_name": "",
+  "department": "",
+  "appointment_date": "2026-01-21",
+  "appointment_time": "16:30",
+  "reason_for_visit": "",
+  "special_requests": "Ophthalmology appointment",
+  "captured_at": "2026-01-21T14:58:39.266747+05:30",
+  "booking_confirmed": true
+}

@@ -1,0 +1,105 @@
+{
+  "call_id": "e0fd4389f6ea783ba18aff5a51ce1a1l",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-21T14:39:12.314527+05:30",
+  "call_end_time": "2026-01-21T14:41:05.654372+05:30",
+  "call_duration_seconds": 113,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "काटा।"
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "पेट में दर्द हो रहा है।"
+    },
+    {
+      "speaker": "agent",
+      "text": " hain?"
+    },
+    {
+      "speaker": "customer",
+      "text": "ज बताइए कौन से डॉक्टर अवेलेबल है आपके पास?"
+    },
+    {
+      "speaker": "agent",
+      "text": " hain?"
+    },
+    {
+      "speaker": "customer",
+      "text": "कना नाभि दिखाती है।"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "स्नेल"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "hoot ka dard kyon hai, bata do."
+    },
+    {
+      "speaker": "customer",
+      "text": "ko dikhana hai."
+    },
+    {
+      "speaker": "agent",
+      "text": " chahenge?"
+    },
+    {
+      "speaker": "customer",
+      "text": ",000 हो गया, कैसे होंगे? कोई और डॉक्टर बताओ।"
+    },
+    {
+      "speaker": "agent",
+      "text": " lagega?"
+    },
+    {
+      "speaker": "customer",
+      "text": "च बजे का अपॉइंटमेंट नहीं मिल सकता है, रिसेट पटेल का?"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "BACKGROUND]"
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "e0fd4389f6ea783ba18aff5a51ce1a1l",
+    "caller_phone": "08006187577",
+    "caller_name": "Siddharth",
+    "patient_name": "Siddharth",
+    "patient_age": 22,
+    "patient_gender": "male",
+    "doctor_name": "Dr Rishabh Patel",
+    "department": "",
+    "appointment_date": "2026-01-21",
+    "appointment_time": "17:00",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-21T14:41:00.614194+05:30",
+    "booking_confirmed": true
+  }
+}

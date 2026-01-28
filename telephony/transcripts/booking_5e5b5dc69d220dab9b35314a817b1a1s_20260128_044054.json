@@ -1,0 +1,16 @@
+{
+  "call_id": "5e5b5dc69d220dab9b35314a817b1a1s",
+  "caller_phone": "08006187577",
+  "caller_name": "Bharti",
+  "patient_name": "Riya",
+  "patient_age": 13,
+  "patient_gender": "female",
+  "doctor_name": "Dr. Renu Raina Sehgal",
+  "department": "",
+  "appointment_date": "2026-01-28",
+  "appointment_time": "12:30",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-28T10:10:54.182882+05:30",
+  "booking_confirmed": true
+}

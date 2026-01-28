@@ -1,0 +1,16 @@
+{
+  "call_id": "d1ee759d341373fad17fa073e3581a1n",
+  "caller_phone": "09556091099",
+  "caller_name": "Seema",
+  "patient_name": "Sahil",
+  "patient_age": 10,
+  "patient_gender": "male",
+  "doctor_name": "Dr. Rajiv Chhabra",
+  "department": "",
+  "appointment_date": "2026-01-24",
+  "appointment_time": "10:00",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-23T11:48:55.316681+05:30",
+  "booking_confirmed": true
+}

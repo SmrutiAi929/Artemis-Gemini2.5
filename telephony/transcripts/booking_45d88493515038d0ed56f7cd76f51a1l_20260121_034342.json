@@ -1,0 +1,16 @@
+{
+  "call_id": "45d88493515038d0ed56f7cd76f51a1l",
+  "caller_phone": "09556091099",
+  "caller_name": "Ravi",
+  "patient_name": "Seema",
+  "patient_age": 23,
+  "patient_gender": "female",
+  "doctor_name": "Dr. Mukesh Patekar",
+  "department": "",
+  "appointment_date": "2026-01-21",
+  "appointment_time": "12:00",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-21T09:13:42.177265+05:30",
+  "booking_confirmed": true
+}

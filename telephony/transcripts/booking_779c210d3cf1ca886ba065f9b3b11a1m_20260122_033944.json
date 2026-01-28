@@ -1,0 +1,16 @@
+{
+  "call_id": "779c210d3cf1ca886ba065f9b3b11a1m",
+  "caller_phone": "08006187577",
+  "caller_name": "Gouri",
+  "patient_name": "Riya",
+  "patient_age": 16,
+  "patient_gender": "female",
+  "doctor_name": "Dr. Himani Kundoo",
+  "department": "",
+  "appointment_date": "2026-01-22",
+  "appointment_time": "18:00",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-22T09:09:44.594538+05:30",
+  "booking_confirmed": true
+}

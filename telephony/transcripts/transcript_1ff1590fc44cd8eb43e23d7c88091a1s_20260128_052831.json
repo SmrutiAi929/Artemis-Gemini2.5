@@ -1,0 +1,62 @@
+{
+  "call_id": "1ff1590fc44cd8eb43e23d7c88091a1s",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-28T10:56:12.751219+05:30",
+  "call_end_time": "2026-01-28T10:58:31.007148+05:30",
+  "call_duration_seconds": 138,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is Gouri."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "'m looking for some eye doctor, can you suggest some?"
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "riya"
+    },
+    {
+      "speaker": "agent",
+      "text": " and gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "th 18th 16th"
+    },
+    {
+      "speaker": "agent",
+      "text": " to see?"
+    },
+    {
+      "speaker": "customer",
+      "text": "you please tell me the appointment slots available for Dr. Vishal Arora?"
+    },
+    {
+      "speaker": "agent",
+      "text": " to book?"
+    },
+    {
+      "speaker": "customer",
+      "text": "?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Vishal Arora?"
+    }
+  ],
+  "booking_data": null
+}

@@ -1,0 +1,16 @@
+{
+  "call_id": "1b72f60dc6d366b29884effc7b201a1l",
+  "caller_phone": "08006187577",
+  "caller_name": "Jai Kumar Rana",
+  "patient_name": "Jai Kumar Rana",
+  "patient_age": 45,
+  "patient_gender": "male",
+  "doctor_name": "Dr Arpit Jain",
+  "department": "Internal Medicine",
+  "appointment_date": "2026-01-21",
+  "appointment_time": "11:00",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-21T11:32:04.616170+05:30",
+  "booking_confirmed": true
+}

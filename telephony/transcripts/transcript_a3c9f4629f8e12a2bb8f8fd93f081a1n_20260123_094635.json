@@ -1,0 +1,14 @@
+{
+  "call_id": "a3c9f4629f8e12a2bb8f8fd93f081a1n",
+  "caller_phone": "09556091099",
+  "call_start_time": "2026-01-23T15:16:24.306972+05:30",
+  "call_end_time": "2026-01-23T15:16:35.600660+05:30",
+  "call_duration_seconds": 11,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    }
+  ],
+  "booking_data": null
+}

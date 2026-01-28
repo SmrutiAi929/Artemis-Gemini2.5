@@ -1,0 +1,97 @@
+{
+  "call_id": "bc1b55a1a1f0eb1773661a383b631a1l",
+  "caller_phone": "09556091099",
+  "call_start_time": "2026-01-21T09:20:15.818982+05:30",
+  "call_end_time": "2026-01-21T09:22:08.141179+05:30",
+  "call_duration_seconds": 112,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is the Pinku."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "want a consultation with Dr. Arpit Jain."
+    },
+    {
+      "speaker": "customer",
+      "text": "tomorrow"
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "सनम म्यूजिक, कुमार वर्मा"
+    },
+    {
+      "speaker": "agent",
+      "text": " age?"
+    },
+    {
+      "speaker": "customer",
+      "text": "2"
+    },
+    {
+      "speaker": "agent",
+      "text": " gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "मेन"
+    },
+    {
+      "speaker": "agent",
+      "text": " prefer?"
+    },
+    {
+      "speaker": "customer",
+      "text": ":00 p.m."
+    },
+    {
+      "speaker": "agent",
+      "text": " Goodbye!"
+    },
+    {
+      "speaker": "customer",
+      "text": "you please confirm the details?"
+    },
+    {
+      "speaker": "agent",
+      "text": " correct?"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "agent",
+      "text": " Goodbye!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "bc1b55a1a1f0eb1773661a383b631a1l",
+    "caller_phone": "09556091099",
+    "caller_name": "Pinku",
+    "patient_name": "Kumar Varma",
+    "patient_age": 32,
+    "patient_gender": "male",
+    "doctor_name": "Dr Arpit Jain",
+    "department": "",
+    "appointment_date": "2026-01-22",
+    "appointment_time": "16:00",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-21T09:21:57.108919+05:30",
+    "booking_confirmed": true
+  }
+}

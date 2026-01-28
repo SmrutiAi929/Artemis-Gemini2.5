@@ -1,0 +1,93 @@
+{
+  "call_id": "1d719b3465f21bffe5c67caafa611a1o",
+  "caller_phone": "09556091099",
+  "call_start_time": "2026-01-24T09:24:05.029364+05:30",
+  "call_end_time": "2026-01-24T09:25:30.563322+05:30",
+  "call_duration_seconds": 85,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "abi"
+    },
+    {
+      "speaker": "agent",
+      "text": " hoon?"
+    },
+    {
+      "speaker": "customer",
+      "text": "से?"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": ". Nalin Bajaj"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "।"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "0"
+    },
+    {
+      "speaker": "agent",
+      "text": "Aur gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "min"
+    },
+    {
+      "speaker": "agent",
+      "text": " ko?"
+    },
+    {
+      "speaker": "customer",
+      "text": "लट, फीमेल, लट, मेल"
+    },
+    {
+      "speaker": "agent",
+      "text": " ke saath?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Je"
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "1d719b3465f21bffe5c67caafa611a1o",
+    "caller_phone": "09556091099",
+    "caller_name": "Ravi",
+    "patient_name": "Smriti",
+    "patient_age": 20,
+    "patient_gender": "male",
+    "doctor_name": "Dr. Nalini Bajaj",
+    "department": "",
+    "appointment_date": "2026-01-26",
+    "appointment_time": "11:00",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-24T09:25:25.596561+05:30",
+    "booking_confirmed": true
+  }
+}

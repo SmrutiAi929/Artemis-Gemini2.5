@@ -1,0 +1,22 @@
+{
+  "call_id": "25e279744b5e30bd9d3435aff5321a1l",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-21T11:56:23.897403+05:30",
+  "call_end_time": "2026-01-21T11:56:39.651942+05:30",
+  "call_duration_seconds": 15,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "ले तो करें।"
+    },
+    {
+      "speaker": "agent",
+      "text": " hoon?"
+    }
+  ],
+  "booking_data": null
+}

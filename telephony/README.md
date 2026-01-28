@@ -10,7 +10,7 @@ This folder adds a **Python telephony WebSocket service** modeled after the work
 
 ### Ports / paths (match your existing convention)
 - **Production telephony:** `ws://<VM_IP>:8080/ws`
-- **Testing telephony:** `ws://<VM_IP>:8081/wsNew1`
+- **Testing telephony:** `ws://<VM_IP>:8085/ws`
 
 > Note: This telephony service is plain **WS** (not WSS) because Waybeo uses `ws://` on VM ports.
 
@@ -30,7 +30,7 @@ HOST=0.0.0.0 PORT=8080 WS_PATH=/ws python3 main.py
 
 **Test**
 ```bash
-HOST=0.0.0.0 PORT=8081 WS_PATH=/wsNew1 python3 main.py
+HOST=0.0.0.0 PORT=8085 WS_PATH=/ws python3 main.py
 ```
 
 ### Required environment variables

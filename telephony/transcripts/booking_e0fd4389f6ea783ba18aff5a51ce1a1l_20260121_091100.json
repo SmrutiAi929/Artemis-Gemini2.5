@@ -1,0 +1,16 @@
+{
+  "call_id": "e0fd4389f6ea783ba18aff5a51ce1a1l",
+  "caller_phone": "08006187577",
+  "caller_name": "Siddharth",
+  "patient_name": "Siddharth",
+  "patient_age": 22,
+  "patient_gender": "male",
+  "doctor_name": "Dr Rishabh Patel",
+  "department": "",
+  "appointment_date": "2026-01-21",
+  "appointment_time": "17:00",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-21T14:41:00.614194+05:30",
+  "booking_confirmed": true
+}

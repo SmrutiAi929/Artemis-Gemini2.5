@@ -1,0 +1,89 @@
+{
+  "call_id": "ce9a74ec16064751b958086b37331a1s",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-28T10:58:36.956119+05:30",
+  "call_end_time": "2026-01-28T11:00:31.586895+05:30",
+  "call_duration_seconds": 114,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "नाम गौरी है।"
+    },
+    {
+      "speaker": "agent",
+      "text": " hoon?"
+    },
+    {
+      "speaker": "customer",
+      "text": "ऑब्स एंड गाइनी की डॉक्टर के बारे में जानना था, आप बताइए?"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", आप बताइए, आपके आज कौन से डॉक्टर अवेलेबल है?"
+    },
+    {
+      "speaker": "agent",
+      "text": " chahenge?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Venu Vanka chahie appointment"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "'s name Riya"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "3"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", मेरे को 2:30 का अपॉइंटमेंट बुक कर दीजिए।"
+    },
+    {
+      "speaker": "customer",
+      "text": "पेशेंट डिटेल्स और अपॉइंटमेंट बुकिंग कंफर्म करेंगी?"
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "ce9a74ec16064751b958086b37331a1s",
+    "caller_phone": "08006187577",
+    "caller_name": "Gouri",
+    "patient_name": "Riya",
+    "patient_age": 30,
+    "patient_gender": "female",
+    "doctor_name": "Dr. Veenu Agarwal",
+    "department": "",
+    "appointment_date": "2026-01-28",
+    "appointment_time": "14:30",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-28T11:00:26.581220+05:30",
+    "booking_confirmed": true
+  }
+}

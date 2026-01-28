@@ -1,0 +1,93 @@
+{
+  "call_id": "5a0d6ff1caec29778a944a60630f1a1l",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-21T11:59:05.833155+05:30",
+  "call_end_time": "2026-01-21T12:01:26.749421+05:30",
+  "call_duration_seconds": 140,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "need is Gauri."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "बताइए।"
+    },
+    {
+      "speaker": "agent",
+      "text": " hain?"
+    },
+    {
+      "speaker": "customer",
+      "text": "का नाम, \"चारू\" है?"
+    },
+    {
+      "speaker": "agent",
+      "text": " Seth?"
+    },
+    {
+      "speaker": "customer",
+      "text": "otei meu nome"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "?"
+    },
+    {
+      "speaker": "agent",
+      "text": " hain?"
+    },
+    {
+      "speaker": "customer",
+      "text": "you please confirm me the thing once?"
+    },
+    {
+      "speaker": "agent",
+      "text": " kar doon?"
+    },
+    {
+      "speaker": "customer",
+      "text": "BACKGROUND]"
+    },
+    {
+      "speaker": "agent",
+      "text": " hain?"
+    },
+    {
+      "speaker": "customer",
+      "text": "oglio parlare?"
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "5a0d6ff1caec29778a944a60630f1a1l",
+    "caller_phone": "08006187577",
+    "caller_name": "Gouri",
+    "patient_name": "Tarun",
+    "patient_age": 30,
+    "patient_gender": "female",
+    "doctor_name": "Dr. Neelima Sewani",
+    "department": "Physiotherapy",
+    "appointment_date": "2026-01-21",
+    "appointment_time": "17:00",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-21T12:01:21.646483+05:30",
+    "booking_confirmed": true
+  }
+}

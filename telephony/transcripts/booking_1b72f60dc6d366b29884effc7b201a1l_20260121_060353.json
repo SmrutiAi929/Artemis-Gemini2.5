@@ -1,0 +1,16 @@
+{
+  "call_id": "1b72f60dc6d366b29884effc7b201a1l",
+  "caller_phone": "08006187577",
+  "caller_name": "Sneha",
+  "patient_name": "Sneha",
+  "patient_age": 21,
+  "patient_gender": "female",
+  "doctor_name": "Dr. Vishal Arora",
+  "department": "",
+  "appointment_date": "2026-01-21",
+  "appointment_time": "11:30",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-21T11:33:53.652963+05:30",
+  "booking_confirmed": true
+}

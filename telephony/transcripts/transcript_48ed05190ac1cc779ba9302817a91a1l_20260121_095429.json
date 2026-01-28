@@ -1,0 +1,129 @@
+{
+  "call_id": "48ed05190ac1cc779ba9302817a91a1l",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-21T15:21:58.089123+05:30",
+  "call_end_time": "2026-01-21T15:24:29.271650+05:30",
+  "call_duration_seconds": 151,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is Gouri."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "you please help me with some endocrinologists, doctor, available?"
+    },
+    {
+      "speaker": "agent",
+      "text": " looking?"
+    },
+    {
+      "speaker": "customer",
+      "text": "ocrinologist"
+    },
+    {
+      "speaker": "agent",
+      "text": " an appointment?"
+    },
+    {
+      "speaker": "customer",
+      "text": "6:00 p.m?"
+    },
+    {
+      "speaker": "agent",
+      "text": " time?"
+    },
+    {
+      "speaker": "customer",
+      "text": "the doctor available tomorrow early morning?"
+    },
+    {
+      "speaker": "agent",
+      "text": " you?"
+    },
+    {
+      "speaker": "customer",
+      "text": "ki Singh doctor Dheeraj Kapoor's timing again?"
+    },
+    {
+      "speaker": "agent",
+      "text": " an appointment"
+    },
+    {
+      "speaker": "customer",
+      "text": ", what time?"
+    },
+    {
+      "speaker": "agent",
+      "text": " like?"
+    },
+    {
+      "speaker": "customer",
+      "text": ".m.?"
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is Riya."
+    },
+    {
+      "speaker": "agent",
+      "text": " and gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "is 27 and female."
+    },
+    {
+      "speaker": "customer",
+      "text": "you captured the details of the patient? Can you please confirm me?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", are you there?"
+    },
+    {
+      "speaker": "customer",
+      "text": "2B"
+    },
+    {
+      "speaker": "customer",
+      "text": ", please, confirm me the patient detail."
+    },
+    {
+      "speaker": "agent",
+      "text": "at 11:30"
+    },
+    {
+      "speaker": "agent",
+      "text": " Goodbye!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "48ed05190ac1cc779ba9302817a91a1l",
+    "caller_phone": "08006187577",
+    "caller_name": "Gouri",
+    "patient_name": "Riya",
+    "patient_age": 27,
+    "patient_gender": "female",
+    "doctor_name": "Dr Dheeraj Kapoor",
+    "department": "",
+    "appointment_date": "2026-01-22",
+    "appointment_time": "11:30",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-21T15:24:24.452918+05:30",
+    "booking_confirmed": true
+  }
+}

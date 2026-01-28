@@ -1,0 +1,16 @@
+{
+  "call_id": "f7f8ecd2db9af9c4fa69e3c2c1391a1l",
+  "caller_phone": "08006187577",
+  "caller_name": "Gouri",
+  "patient_name": "Siddharth",
+  "patient_age": 22,
+  "patient_gender": "male",
+  "doctor_name": "Dr. Rahul Mehrotra",
+  "department": "",
+  "appointment_date": "2026-01-22",
+  "appointment_time": "10:00",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-21T14:29:49.269507+05:30",
+  "booking_confirmed": true
+}

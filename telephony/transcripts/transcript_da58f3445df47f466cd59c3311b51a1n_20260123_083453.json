@@ -1,0 +1,105 @@
+{
+  "call_id": "da58f3445df47f466cd59c3311b51a1n",
+  "caller_phone": "09999167370",
+  "call_start_time": "2026-01-23T14:03:08.116953+05:30",
+  "call_end_time": "2026-01-23T14:04:53.406580+05:30",
+  "call_duration_seconds": 105,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "दि साका"
+    },
+    {
+      "speaker": "agent",
+      "text": " hoon?"
+    },
+    {
+      "speaker": "customer",
+      "text": "डॉक्टर का अप्वाइंटमेंट बुक करवाना था।"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "me."
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "5 साल में"
+    },
+    {
+      "speaker": "agent",
+      "text": "Aur gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "email"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "आरटेमिस में डॉक्टर आईपीएस ओवरऑय से मिलना है।"
+    },
+    {
+      "speaker": "customer",
+      "text": "के लिए।"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "you sure, voh 11 se do milenge?"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "डॉक्टर ने सर्जिकली सजेस्ट किया है, तो वह पॉसिबल वो कर पाएंगे?"
+    },
+    {
+      "speaker": "agent",
+      "text": " kar doon?"
+    },
+    {
+      "speaker": "customer",
+      "text": "nam"
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "da58f3445df47f466cd59c3311b51a1n",
+    "caller_phone": "09999167370",
+    "caller_name": "Vishakha",
+    "patient_name": "Vishakha",
+    "patient_age": 25,
+    "patient_gender": "female",
+    "doctor_name": "Dr. Inderpreet Singh Oberoi",
+    "department": "",
+    "appointment_date": "2026-01-24",
+    "appointment_time": "11:00",
+    "reason_for_visit": "Surgical case due to ankle problem",
+    "special_requests": "",
+    "captured_at": "2026-01-23T14:04:48.450548+05:30",
+    "booking_confirmed": true
+  }
+}

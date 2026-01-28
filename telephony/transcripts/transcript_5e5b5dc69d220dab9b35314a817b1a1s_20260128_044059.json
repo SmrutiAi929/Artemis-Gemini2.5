@@ -1,0 +1,93 @@
+{
+  "call_id": "5e5b5dc69d220dab9b35314a817b1a1s",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-28T10:08:51.484724+05:30",
+  "call_end_time": "2026-01-28T10:10:59.208052+05:30",
+  "call_duration_seconds": 127,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is body."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "for OBG and gyno doctor can you suggest some?"
+    },
+    {
+      "speaker": "agent",
+      "text": " for?"
+    },
+    {
+      "speaker": "customer",
+      "text": ". Renu Rayna Sahgal"
+    },
+    {
+      "speaker": "agent",
+      "text": " for you?"
+    },
+    {
+      "speaker": "customer",
+      "text": "you please repeat the timing?"
+    },
+    {
+      "speaker": "agent",
+      "text": " you?"
+    },
+    {
+      "speaker": "customer",
+      "text": "want to book for today. Is it issue available today?"
+    },
+    {
+      "speaker": "agent",
+      "text": " time?"
+    },
+    {
+      "speaker": "customer",
+      "text": ". today?"
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": ". tech 1000"
+    },
+    {
+      "speaker": "agent",
+      "text": " gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "3 female"
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "5e5b5dc69d220dab9b35314a817b1a1s",
+    "caller_phone": "08006187577",
+    "caller_name": "Bharti",
+    "patient_name": "Riya",
+    "patient_age": 13,
+    "patient_gender": "female",
+    "doctor_name": "Dr. Renu Raina Sehgal",
+    "department": "",
+    "appointment_date": "2026-01-28",
+    "appointment_time": "12:30",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-28T10:10:54.182882+05:30",
+    "booking_confirmed": true
+  }
+}

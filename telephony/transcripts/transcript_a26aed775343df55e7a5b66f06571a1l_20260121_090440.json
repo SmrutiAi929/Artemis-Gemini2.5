@@ -1,0 +1,54 @@
+{
+  "call_id": "a26aed775343df55e7a5b66f06571a1l",
+  "caller_phone": "09556091099",
+  "call_start_time": "2026-01-21T14:33:16.051912+05:30",
+  "call_end_time": "2026-01-21T14:34:40.598701+05:30",
+  "call_duration_seconds": 84,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is the Neha."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "0 a.m."
+    },
+    {
+      "speaker": "agent",
+      "text": " me?"
+    },
+    {
+      "speaker": "customer",
+      "text": ". Seema Dheer"
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "1:00 a.m."
+    },
+    {
+      "speaker": "agent",
+      "text": " for tomorrow?"
+    },
+    {
+      "speaker": "customer",
+      "text": ". Right?"
+    },
+    {
+      "speaker": "agent",
+      "text": " day?"
+    }
+  ],
+  "booking_data": null
+}

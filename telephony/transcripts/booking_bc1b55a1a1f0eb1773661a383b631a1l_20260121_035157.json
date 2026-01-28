@@ -1,0 +1,16 @@
+{
+  "call_id": "bc1b55a1a1f0eb1773661a383b631a1l",
+  "caller_phone": "09556091099",
+  "caller_name": "Pinku",
+  "patient_name": "Kumar Varma",
+  "patient_age": 32,
+  "patient_gender": "male",
+  "doctor_name": "Dr Arpit Jain",
+  "department": "",
+  "appointment_date": "2026-01-22",
+  "appointment_time": "16:00",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-21T09:21:57.108919+05:30",
+  "booking_confirmed": true
+}

@@ -1,0 +1,117 @@
+{
+  "call_id": "e14aea6c84210ce106918f6c2ba11a1l",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-21T15:05:59.988888+05:30",
+  "call_end_time": "2026-01-21T15:08:20.648992+05:30",
+  "call_duration_seconds": 140,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", ma'am I set my alarm at"
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "hello"
+    },
+    {
+      "speaker": "agent",
+      "text": " you?"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "agent",
+      "text": " hoon?"
+    },
+    {
+      "speaker": "customer",
+      "text": "बोला मेरा नाम प्रियंका है।"
+    },
+    {
+      "speaker": "agent",
+      "text": " hoon?"
+    },
+    {
+      "speaker": "customer",
+      "text": "एंडोक्राइनोलॉजिस्ट के बारे में जानना है।"
+    },
+    {
+      "speaker": "agent",
+      "text": " rahe hain?"
+    },
+    {
+      "speaker": "customer",
+      "text": "in, aap bataiye aapke the kaun se doctor available hain?"
+    },
+    {
+      "speaker": "agent",
+      "text": " hain?"
+    },
+    {
+      "speaker": "customer",
+      "text": "रेट का फुल कवर कर दीजिए 3:30."
+    },
+    {
+      "speaker": "agent",
+      "text": " hoon?"
+    },
+    {
+      "speaker": "customer",
+      "text": "inka naam hai"
+    },
+    {
+      "speaker": "customer",
+      "text": "in seton"
+    },
+    {
+      "speaker": "agent",
+      "text": " aur gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "eta the"
+    },
+    {
+      "speaker": "customer",
+      "text": ", can you please repeat the patient detail?"
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "e14aea6c84210ce106918f6c2ba11a1l",
+    "caller_phone": "08006187577",
+    "caller_name": "Priyanka",
+    "patient_name": "Nitin",
+    "patient_age": 60,
+    "patient_gender": "male",
+    "doctor_name": "Dr Dheeraj Kapoor",
+    "department": "",
+    "appointment_date": "2026-01-21",
+    "appointment_time": "15:30",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-21T15:08:15.483972+05:30",
+    "booking_confirmed": true
+  }
+}

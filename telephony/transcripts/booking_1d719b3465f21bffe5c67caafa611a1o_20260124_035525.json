@@ -1,0 +1,16 @@
+{
+  "call_id": "1d719b3465f21bffe5c67caafa611a1o",
+  "caller_phone": "09556091099",
+  "caller_name": "Ravi",
+  "patient_name": "Smriti",
+  "patient_age": 20,
+  "patient_gender": "male",
+  "doctor_name": "Dr. Nalini Bajaj",
+  "department": "",
+  "appointment_date": "2026-01-26",
+  "appointment_time": "11:00",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-24T09:25:25.596561+05:30",
+  "booking_confirmed": true
+}

@@ -1,0 +1,16 @@
+{
+  "call_id": "c87fc22be30ea29ec3a0b7cfd32c1a1l",
+  "caller_phone": "08006187577",
+  "caller_name": "Gauri",
+  "patient_name": "Neha",
+  "patient_age": 24,
+  "patient_gender": "female",
+  "doctor_name": "Dr. Nutan Aggarwal",
+  "department": "",
+  "appointment_date": "2026-01-21",
+  "appointment_time": "14:30",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-21T10:44:47.744160+05:30",
+  "booking_confirmed": true
+}

@@ -1,0 +1,50 @@
+{
+  "call_id": "371ebf8d0ba2231edb7eb234f4ef1a1l",
+  "caller_phone": "09556091099",
+  "call_start_time": "2026-01-21T14:35:43.705266+05:30",
+  "call_end_time": "2026-01-21T14:36:34.970749+05:30",
+  "call_duration_seconds": 51,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "want to consultation."
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", my name is Asim."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "a.m."
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "agent",
+      "text": " instead?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", could you please repeat?"
+    },
+    {
+      "speaker": "agent",
+      "text": " passed?"
+    }
+  ],
+  "booking_data": null
+}
