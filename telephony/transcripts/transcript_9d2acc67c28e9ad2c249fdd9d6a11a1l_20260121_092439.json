@@ -1,0 +1,85 @@
+{
+  "call_id": "9d2acc67c28e9ad2c249fdd9d6a11a1l",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-21T14:53:19.409505+05:30",
+  "call_end_time": "2026-01-21T14:54:39.277225+05:30",
+  "call_duration_seconds": 79,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "call will be recorded."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "item"
+    },
+    {
+      "speaker": "agent",
+      "text": " you?"
+    },
+    {
+      "speaker": "customer",
+      "text": "you please tell me about the Spine Surgery?"
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "sheet"
+    },
+    {
+      "speaker": "agent",
+      "text": " age?"
+    },
+    {
+      "speaker": "customer",
+      "text": ".C . 2316"
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Hindi"
+    },
+    {
+      "speaker": "customer",
+      "text": "100 20 x 7 Y / x."
+    },
+    {
+      "speaker": "agent",
+      "text": " department,"
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "9d2acc67c28e9ad2c249fdd9d6a11a1l",
+    "caller_phone": "08006187577",
+    "caller_name": "Nikita",
+    "patient_name": "Nikita",
+    "patient_age": 16,
+    "patient_gender": "male",
+    "doctor_name": "",
+    "department": "Spine Surgery",
+    "appointment_date": "2026-01-22",
+    "appointment_time": "11:00",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-21T14:54:34.230605+05:30",
+    "booking_confirmed": true
+  }
+}

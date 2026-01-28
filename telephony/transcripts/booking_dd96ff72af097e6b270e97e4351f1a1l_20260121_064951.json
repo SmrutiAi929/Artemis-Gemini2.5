@@ -1,0 +1,16 @@
+{
+  "call_id": "dd96ff72af097e6b270e97e4351f1a1l",
+  "caller_phone": "09971113297",
+  "caller_name": "Ramesh",
+  "patient_name": "Naman",
+  "patient_age": 10,
+  "patient_gender": "male",
+  "doctor_name": "Dr. Hemant Gogia",
+  "department": "",
+  "appointment_date": "2026-01-22",
+  "appointment_time": "10:00",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-21T12:19:51.871310+05:30",
+  "booking_confirmed": true
+}

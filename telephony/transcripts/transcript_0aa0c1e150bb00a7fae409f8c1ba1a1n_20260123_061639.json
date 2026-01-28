@@ -1,0 +1,93 @@
+{
+  "call_id": "0aa0c1e150bb00a7fae409f8c1ba1a1n",
+  "caller_phone": "09556091099",
+  "call_start_time": "2026-01-23T11:44:47.096194+05:30",
+  "call_end_time": "2026-01-23T11:46:39.167220+05:30",
+  "call_duration_seconds": 112,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is Rohan Chauhan."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "want a consultation with Dr. Sheema Dhir's."
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", patient name is also home. That's me."
+    },
+    {
+      "speaker": "agent",
+      "text": " age?"
+    },
+    {
+      "speaker": "customer",
+      "text": "5"
+    },
+    {
+      "speaker": "agent",
+      "text": " gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "ल"
+    },
+    {
+      "speaker": "agent",
+      "text": " ji?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Saturday"
+    },
+    {
+      "speaker": "agent",
+      "text": " tomorrow?"
+    },
+    {
+      "speaker": "customer",
+      "text": "1 10"
+    },
+    {
+      "speaker": "agent",
+      "text": " correct?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", correct."
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "0aa0c1e150bb00a7fae409f8c1ba1a1n",
+    "caller_phone": "09556091099",
+    "caller_name": "Rohan Chauhan",
+    "patient_name": "Rohan Chauhan",
+    "patient_age": 25,
+    "patient_gender": "male",
+    "doctor_name": "Dr. Seema Dhir",
+    "department": "",
+    "appointment_date": "2026-01-24",
+    "appointment_time": "11:00",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-23T11:46:34.124286+05:30",
+    "booking_confirmed": true
+  }
+}

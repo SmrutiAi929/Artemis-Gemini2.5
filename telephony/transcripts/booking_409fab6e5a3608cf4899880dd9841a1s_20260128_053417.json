@@ -1,0 +1,16 @@
+{
+  "call_id": "409fab6e5a3608cf4899880dd9841a1s",
+  "caller_phone": "08006187577",
+  "caller_name": "Gouri",
+  "patient_name": "Gouri",
+  "patient_age": 26,
+  "patient_gender": "female",
+  "doctor_name": "Dr. Amit Kumar Chaurasia",
+  "department": "",
+  "appointment_date": "2026-01-28",
+  "appointment_time": "11:30",
+  "reason_for_visit": "Chest pain",
+  "special_requests": "",
+  "captured_at": "2026-01-28T11:04:17.808838+05:30",
+  "booking_confirmed": true
+}

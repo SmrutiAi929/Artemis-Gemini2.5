@@ -1,0 +1,105 @@
+{
+  "call_id": "ff02a4bdb060ffe07bca2a6bcc9f1a1l",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-21T14:16:52.938764+05:30",
+  "call_end_time": "2026-01-21T14:19:25.577605+05:30",
+  "call_duration_seconds": 152,
+  "segments": [
+    {
+      "speaker": "customer",
+      "text": "భినయం."
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "is Gauri."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": ","
+    },
+    {
+      "speaker": "customer",
+      "text": "stomach ache, can you please suggest me some doctors?"
+    },
+    {
+      "speaker": "agent",
+      "text": " availability?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", please suggest me some doctor as well."
+    },
+    {
+      "speaker": "agent",
+      "text": " you prefer?"
+    },
+    {
+      "speaker": "customer",
+      "text": "ummy is a star"
+    },
+    {
+      "speaker": "agent",
+      "text": " gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "and age and gender."
+    },
+    {
+      "speaker": "agent",
+      "text": " doctor?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", please suggest me some more."
+    },
+    {
+      "speaker": "agent",
+      "text": " prefer?"
+    },
+    {
+      "speaker": "customer",
+      "text": "énergie"
+    },
+    {
+      "speaker": "agent",
+      "text": " gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is Hrithik age is 19 male gender."
+    },
+    {
+      "speaker": "customer",
+      "text": "you please tell me?"
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "ff02a4bdb060ffe07bca2a6bcc9f1a1l",
+    "caller_phone": "08006187577",
+    "caller_name": "Gouri",
+    "patient_name": "Ritik",
+    "patient_age": 19,
+    "patient_gender": "male",
+    "doctor_name": "Dr. M.A. Mir",
+    "department": "",
+    "appointment_date": "2026-01-21",
+    "appointment_time": "11:00",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-21T14:19:20.505441+05:30",
+    "booking_confirmed": true
+  }
+}

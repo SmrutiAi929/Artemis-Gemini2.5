@@ -1,0 +1,86 @@
+{
+  "call_id": "b6311d8f41ade884ca5d0dfc37e01a1l",
+  "caller_phone": "09556091099",
+  "call_start_time": "2026-01-21T09:36:43.764954+05:30",
+  "call_end_time": "2026-01-21T09:38:31.872208+05:30",
+  "call_duration_seconds": 108,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", my name is So, Manoj."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "थिक?"
+    },
+    {
+      "speaker": "agent",
+      "text": " chahenge?"
+    },
+    {
+      "speaker": "customer",
+      "text": ". Nalini Bajaj"
+    },
+    {
+      "speaker": "agent",
+      "text": " chahenge?"
+    },
+    {
+      "speaker": "customer",
+      "text": "urt"
+    },
+    {
+      "speaker": "customer",
+      "text": "या, आप बता सकते हैं उनका टाइमिंग?"
+    },
+    {
+      "speaker": "agent",
+      "text": " chahenge?"
+    },
+    {
+      "speaker": "customer",
+      "text": "ठीक है आप बुक कर लीजिए आज के लिए।"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "शन का नाम"
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "itu"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "5 and female"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": null
+}

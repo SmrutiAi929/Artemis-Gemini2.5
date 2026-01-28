@@ -1,0 +1,16 @@
+{
+  "call_id": "68ef454089586e5c5654fedd6b191a1r",
+  "caller_phone": "08006187577",
+  "caller_name": "Gauri",
+  "patient_name": "Priya",
+  "patient_age": 16,
+  "patient_gender": "female",
+  "doctor_name": "Dr. Vishal Arora",
+  "department": "",
+  "appointment_date": "2026-01-27",
+  "appointment_time": "13:30",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-27T11:09:39.618187+05:30",
+  "booking_confirmed": true
+}

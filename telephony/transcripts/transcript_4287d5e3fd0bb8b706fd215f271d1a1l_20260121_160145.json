@@ -1,0 +1,74 @@
+{
+  "call_id": "4287d5e3fd0bb8b706fd215f271d1a1l",
+  "caller_phone": "09767522661",
+  "call_start_time": "2026-01-21T21:30:14.844549+05:30",
+  "call_end_time": "2026-01-21T21:31:45.550753+05:30",
+  "call_duration_seconds": 90,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "a"
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "नाम रंगनाथन स्वामी है।"
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "he na Coca-Cola ke bare mein janna tha"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "से हॉस्पिटल के लिए?"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes?"
+    },
+    {
+      "speaker": "customer",
+      "text": "सी हॉस्पिटल के लिए?"
+    },
+    {
+      "speaker": "agent",
+      "text": " hain?"
+    },
+    {
+      "speaker": "customer",
+      "text": "। आप कुछ पूछना चाहते हैं?"
+    },
+    {
+      "speaker": "agent",
+      "text": " chahiye?"
+    },
+    {
+      "speaker": "customer",
+      "text": "। अभी नहीं।"
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": null
+}

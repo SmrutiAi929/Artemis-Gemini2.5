@@ -1,0 +1,105 @@
+{
+  "call_id": "952553c07bb5fd16d7a56e4db21c1a1m",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-22T09:15:14.543236+05:30",
+  "call_end_time": "2026-01-22T09:17:12.430811+05:30",
+  "call_duration_seconds": 117,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is Priya."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "कमर में बहुत दर्द है। आप मेरे को बताइए कौन से डॉक्टर अवेलेबल है?"
+    },
+    {
+      "speaker": "agent",
+      "text": " hain?"
+    },
+    {
+      "speaker": "customer",
+      "text": "riya hi hun main hi hun patient, Priya."
+    },
+    {
+      "speaker": "agent",
+      "text": " se?"
+    },
+    {
+      "speaker": "customer",
+      "text": "चाहिए।"
+    },
+    {
+      "speaker": "agent",
+      "text": " hain?"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "agent",
+      "text": " chahenge?"
+    },
+    {
+      "speaker": "customer",
+      "text": ". विवेक वैभव का टाइम स्लॉट बता दीजिए।"
+    },
+    {
+      "speaker": "agent",
+      "text": " hain?"
+    },
+    {
+      "speaker": "customer",
+      "text": "हां 11:00 का अपॉइंटमेंट बुक कर दीजिए मेरा।"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "5"
+    },
+    {
+      "speaker": "agent",
+      "text": "Aur gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "है एक बारी।"
+    },
+    {
+      "speaker": "customer",
+      "text": "you please confirm me the patient details?"
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "952553c07bb5fd16d7a56e4db21c1a1m",
+    "caller_phone": "08006187577",
+    "caller_name": "Priya",
+    "patient_name": "Priya",
+    "patient_age": 25,
+    "patient_gender": "female",
+    "doctor_name": "Dr. Vivek Vaibhav",
+    "department": "Orthopaedics",
+    "appointment_date": "2026-01-22",
+    "appointment_time": "11:00",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-22T09:17:05.427034+05:30",
+    "booking_confirmed": true
+  }
+}

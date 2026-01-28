@@ -1,0 +1,16 @@
+{
+  "call_id": "0a6ce020e5a8795b874c15ce1a381a1l",
+  "caller_phone": "09999984076",
+  "caller_name": "Amit",
+  "patient_name": "Amit",
+  "patient_age": 45,
+  "patient_gender": "male",
+  "doctor_name": "",
+  "department": "Internal Medicine",
+  "appointment_date": "2026-01-21",
+  "appointment_time": "11:00",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-21T11:50:50.861266+05:30",
+  "booking_confirmed": true
+}

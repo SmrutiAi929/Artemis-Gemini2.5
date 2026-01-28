@@ -1,0 +1,105 @@
+{
+  "call_id": "445a800f4afe395aee588ff744b21a1l",
+  "caller_phone": "09999984076",
+  "call_start_time": "2026-01-21T11:51:56.518035+05:30",
+  "call_end_time": "2026-01-21T11:53:53.002900+05:30",
+  "call_duration_seconds": 116,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "शन मेहता"
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "want to book an appointment."
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "it Sharma"
+    },
+    {
+      "speaker": "agent",
+      "text": " age?"
+    },
+    {
+      "speaker": "customer",
+      "text": "5"
+    },
+    {
+      "speaker": "agent",
+      "text": " gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "il."
+    },
+    {
+      "speaker": "agent",
+      "text": " with?"
+    },
+    {
+      "speaker": "customer",
+      "text": "and somebody in cardiology"
+    },
+    {
+      "speaker": "agent",
+      "text": " to see?"
+    },
+    {
+      "speaker": "customer",
+      "text": ". DK Jam"
+    },
+    {
+      "speaker": "agent",
+      "text": " for you?"
+    },
+    {
+      "speaker": "customer",
+      "text": "after tomorrow 3:00 p.m."
+    },
+    {
+      "speaker": "agent",
+      "text": " correct?"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "445a800f4afe395aee588ff744b21a1l",
+    "caller_phone": "09999984076",
+    "caller_name": "Gulshan Mehta",
+    "patient_name": "Rohit Sharma",
+    "patient_age": 35,
+    "patient_gender": "male",
+    "doctor_name": "Dr. DK Jhamb",
+    "department": "",
+    "appointment_date": "2026-01-23",
+    "appointment_time": "15:00",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-21T11:53:48.143188+05:30",
+    "booking_confirmed": true
+  }
+}

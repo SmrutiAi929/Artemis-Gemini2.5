@@ -1,0 +1,16 @@
+{
+  "call_id": "e14aea6c84210ce106918f6c2ba11a1l",
+  "caller_phone": "08006187577",
+  "caller_name": "Priyanka",
+  "patient_name": "Nitin",
+  "patient_age": 60,
+  "patient_gender": "male",
+  "doctor_name": "Dr Dheeraj Kapoor",
+  "department": "",
+  "appointment_date": "2026-01-21",
+  "appointment_time": "15:30",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-21T15:08:15.483972+05:30",
+  "booking_confirmed": true
+}

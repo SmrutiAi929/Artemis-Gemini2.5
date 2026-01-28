@@ -1,0 +1,73 @@
+{
+  "call_id": "11c4a3bae75faba4973a75fa78451a1r",
+  "caller_phone": "09556091099",
+  "call_start_time": "2026-01-27T10:56:25.515250+05:30",
+  "call_end_time": "2026-01-27T10:57:42.496232+05:30",
+  "call_duration_seconds": 76,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", my name is Smriti."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "want to consultation with Dr. Arpit Jain tomorrow."
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "'s name is also Smriti."
+    },
+    {
+      "speaker": "customer",
+      "text": "thas, I am the patient."
+    },
+    {
+      "speaker": "agent",
+      "text": " gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "5 mail"
+    },
+    {
+      "speaker": "agent",
+      "text": " to book?"
+    },
+    {
+      "speaker": "customer",
+      "text": "11:00 a.m."
+    },
+    {
+      "speaker": "agent",
+      "text": " Goodbye!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "11c4a3bae75faba4973a75fa78451a1r",
+    "caller_phone": "09556091099",
+    "caller_name": "Smruthi",
+    "patient_name": "Smruthi",
+    "patient_age": 25,
+    "patient_gender": "male",
+    "doctor_name": "Dr. Arpit Jain",
+    "department": "",
+    "appointment_date": "2026-01-28",
+    "appointment_time": "11:00",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-27T10:57:37.300933+05:30",
+    "booking_confirmed": true
+  }
+}

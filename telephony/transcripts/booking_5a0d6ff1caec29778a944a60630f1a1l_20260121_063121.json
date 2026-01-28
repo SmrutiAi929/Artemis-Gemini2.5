@@ -1,0 +1,16 @@
+{
+  "call_id": "5a0d6ff1caec29778a944a60630f1a1l",
+  "caller_phone": "08006187577",
+  "caller_name": "Gouri",
+  "patient_name": "Tarun",
+  "patient_age": 30,
+  "patient_gender": "female",
+  "doctor_name": "Dr. Neelima Sewani",
+  "department": "Physiotherapy",
+  "appointment_date": "2026-01-21",
+  "appointment_time": "17:00",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-21T12:01:21.646483+05:30",
+  "booking_confirmed": true
+}

@@ -21,7 +21,7 @@ import json
 import os
 import time
 from dataclasses import dataclass, field
-from datetime import datetime
+from datetime import datetime, timedelta
 from typing import Any, Dict, List, Optional
 from urllib.parse import parse_qs, urlparse
 
@@ -43,6 +43,15 @@ from rxone_api import (
     DoctorInfo,
     parse_doctor_name,
     get_ist_datetime
+)
+from booking_capture import (
+    GEMINI_TOOLS,
+    BookingData,
+    CallTranscript,
+    handle_capture_booking_tool,
+    save_booking_data,
+    load_booking_data,
+    save_call_transcript
 )
 
 # Initialize logger
@@ -86,6 +95,8 @@ class TelephonySession:
     should_disconnect: bool = False
     # Accumulator for full bot response (to detect confirmation across multiple transcript chunks)
     full_bot_response: str = field(default_factory=str)
+    # Captured booking data from Gemini tool call (structured data - no regex needed!)
+    captured_booking: Optional[BookingData] = None
 
 
 def _parse_provider_from_path(path: str, default_provider: str) -> TelephonyProvider:
@@ -136,6 +147,9 @@ def _read_prompt_text() -> str:
         current_time = current_datetime.strftime("%I:%M %p")
         current_datetime_full = current_datetime.strftime("%Y-%m-%d %H:%M:%S")
         
+        # Calculate next available slot (at least 30 min from now)
+        next_available_time = (current_datetime + timedelta(minutes=30)).strftime("%I:%M %p")
+        
         timezone_info = f"""
 ====================================================================
 CURRENT DATE AND TIME (IST - Indian Standard Time)
@@ -145,6 +159,7 @@ IMPORTANT: All date and time references must use IST (Indian Standard Time).
 Current Date: {current_date}
 Current Time: {current_time} IST
 Full DateTime: {current_datetime_full} IST
+Earliest Available Slot Today: {next_available_time} IST (minimum 30 min from now)
 
 When patients mention:
 - "today" = {current_date}
@@ -153,6 +168,15 @@ When patients mention:
 - "next week" = Calculate 7 days from {current_date}
 - "today at 3 PM" = {current_date} at 3:00 PM IST
 - Any relative date should be calculated from {current_date}
+
+*** TIME VALIDATION FOR TODAY'S BOOKINGS ***
+NEVER accept a booking time for today that is BEFORE {current_time} IST.
+Minimum acceptable time for today: {next_available_time} IST
+
+If patient requests a past time (e.g., 11:00 AM when current time is {current_time}):
+- REJECT the time politely
+- Offer the next available slot: {next_available_time} IST or later
+- Or offer to book for tomorrow instead
 
 CRITICAL: Always use IST timezone. Never use UTC, GMT, or any other timezone.
 Hospital operates in IST. All appointments are scheduled in IST.
@@ -428,6 +452,64 @@ async def _gemini_reader(
             message_count += 1
             if msg.get("setupComplete"):
                 logger.info(f"[{session.ucid}] 🏁 Gemini setupComplete")
+            
+            # =================================================================
+            # HANDLE TOOL CALLS (Function Calling)
+            # =================================================================
+            # Check for tool calls from Gemini (capture_booking_details)
+            tool_call = msg.get("toolCall")
+            if tool_call:
+                function_calls = tool_call.get("functionCalls", [])
+                for fc in function_calls:
+                    func_name = fc.get("name", "")
+                    func_id = fc.get("id", "")
+                    func_args = fc.get("args", {})
+                    
+                    logger.info(f"[{session.ucid}] 🔧 TOOL CALL: {func_name}")
+                    logger.info(f"[{session.ucid}]   Args: {json.dumps(func_args, ensure_ascii=False)}")
+                    
+                    if func_name == "capture_booking_details":
+                        # Handle booking capture tool
+                        try:
+                            booking_data = handle_capture_booking_tool(
+                                call_id=session.ucid,
+                                caller_phone=session.caller_phone,
+                                tool_args=func_args
+                            )
+                            session.captured_booking = booking_data
+                            session.booking_confirmed = True
+                            
+                            logger.info(f"[{session.ucid}] ✅ BOOKING CAPTURED via tool call!")
+                            logger.info(f"[{session.ucid}]   Patient: {booking_data.patient_name}")
+                            logger.info(f"[{session.ucid}]   Age: {booking_data.patient_age}, Gender: {booking_data.patient_gender}")
+                            logger.info(f"[{session.ucid}]   Date: {booking_data.appointment_date}, Time: {booking_data.appointment_time}")
+                            
+                            # Send success response back to Gemini
+                            await session.gemini.send_tool_response(
+                                func_id,
+                                {
+                                    "status": "success",
+                                    "message": f"Booking details captured successfully for {booking_data.patient_name}",
+                                    "booking_id": session.ucid
+                                }
+                            )
+                        except Exception as e:
+                            logger.error(f"[{session.ucid}] ❌ Error handling tool call: {e}", exc_info=True)
+                            # Send error response
+                            await session.gemini.send_tool_response(
+                                func_id,
+                                {
+                                    "status": "error",
+                                    "message": str(e)
+                                }
+                            )
+                    else:
+                        logger.warning(f"[{session.ucid}] ⚠️ Unknown tool: {func_name}")
+                        await session.gemini.send_tool_response(
+                            func_id,
+                            {"status": "error", "message": f"Unknown tool: {func_name}"}
+                        )
+                continue  # Tool call handled, continue to next message
 
             if _is_interrupted(msg):
                 # Barge-in: clear any queued audio to telephony
@@ -502,13 +584,26 @@ async def _gemini_reader(
                             # Accumulate full bot response for confirmation detection
                             session.full_bot_response += " " + bot_message
                             
-                            # Check FULL accumulated bot response for confirmation message
-                            # (Transcripts come in fragments, so we need to check the full text)
-                            if not session.booking_confirmed:
-                                #if _is_booking_confirmation(session.full_bot_response):
+                            # Check for "bye" or "alvida" to trigger auto-hangup
+                            if not session.should_disconnect:
                                 if "bye" in bot_message.lower() or "alvida" in bot_message.lower():
-                                    logger.info(f"[{session.ucid}] ✅ BOOKING CONFIRMATION DETECTED in full response!")
-                                    logger.info(f"[{session.ucid}] 📝 Full bot response: {session.full_bot_response[-200:]}")
+                                    logger.info(f"[{session.ucid}] ✅ GOODBYE DETECTED - Initiating call disconnect!")
+                                    logger.info(f"[{session.ucid}] 📝 Bot message: {bot_message}")
+                                    
+                                    # Check if booking was captured via tool call
+                                    if session.captured_booking:
+                                        logger.info(f"[{session.ucid}] ✅ Booking data was captured via tool call - Good!")
+                                    else:
+                                        # WARNING: Bot said goodbye but tool wasn't called!
+                                        # Check if this looks like a booking conversation
+                                        full_text = session.full_bot_response.lower()
+                                        booking_indicators = ["appointment", "booking", "registered", "confirm", "doctor", "dr."]
+                                        if any(indicator in full_text for indicator in booking_indicators):
+                                            logger.warning(f"[{session.ucid}] ⚠️ BOOKING TOOL NOT CALLED! Bot said goodbye without capturing booking data!")
+                                            logger.warning(f"[{session.ucid}] ⚠️ This booking may be LOST - tool call was skipped!")
+                                        else:
+                                            logger.info(f"[{session.ucid}] ℹ️ No booking in this call (general inquiry)")
+                                    
                                     session.booking_confirmed = True
                                     session.should_disconnect = True
                                     
@@ -519,12 +614,12 @@ async def _gemini_reader(
                                         logger.info(f"[{session.ucid}] 📤 Flushed {len(session.output_buffer)} samples before disconnect")
                                         session.output_buffer = []
                                     
-                                    # Wait briefly for audio to play (confirmation message ~2-3 seconds)
-                                    logger.info(f"[{session.ucid}] ⏳ Waiting 2.5 seconds for confirmation audio to play...")
-                                    await asyncio.sleep(2.5)
+                                    # Wait briefly for audio to play (goodbye message ~1-2 seconds)
+                                    logger.info(f"[{session.ucid}] ⏳ Waiting 2 seconds for goodbye audio to play...")
+                                    await asyncio.sleep(2.0)
                                     
                                     # Disconnect the call NOW
-                                    logger.info(f"[{session.ucid}] 📴 Disconnecting call after booking confirmation")
+                                    logger.info(f"[{session.ucid}] 📴 Disconnecting call after goodbye")
                                     await _send_hangup_to_client(session)
                                     session.closed = True
                                     return  # Exit the gemini reader immediately
@@ -659,6 +754,173 @@ async def _process_exotel_media(
         chunk_np = np.array(chunk, dtype=np.int16)
         audio_b64 = audio_processor.process_input_8k_to_gemini_16k_b64(chunk_np)
         await session.gemini.send_audio_b64_pcm16(audio_b64)
+
+
+def _generate_enhanced_summary(
+    caller_name: str,
+    call_purpose: str,
+    booking_data: Optional[BookingData],
+    appointment_details: Optional[AppointmentDetails],
+    transcript_segments: List[TranscriptSegment]
+) -> str:
+    """
+    Generate an enhanced, human-readable summary based on call purpose and data.
+    
+    Examples:
+    - Booking: "Manoj called to book an appointment for Ritu with Dr. Vishal Arora on 21st January at 11:30 AM"
+    - Inquiry: "Amit called to inquire about Dr. Sharma's availability"
+    - Emergency: "Rahul called regarding emergency services for chest pain"
+    """
+    caller = caller_name or "Caller"
+    
+    # Helper to format date nicely
+    def format_date(date_str: str) -> str:
+        try:
+            from datetime import datetime
+            dt = datetime.strptime(date_str, "%Y-%m-%d")
+            day = dt.day
+            suffix = "th" if 11 <= day <= 13 else {1: "st", 2: "nd", 3: "rd"}.get(day % 10, "th")
+            return dt.strftime(f"%d{suffix} %B")
+        except:
+            return date_str
+    
+    # Helper to format time nicely (24h to 12h)
+    def format_time(time_str: str) -> str:
+        try:
+            from datetime import datetime
+            dt = datetime.strptime(time_str, "%H:%M")
+            return dt.strftime("%I:%M %p").lstrip("0")
+        except:
+            return time_str
+    
+    # 1. APPOINTMENT BOOKING
+    if call_purpose == "appointment_booking":
+        patient_name = None
+        doctor_name = None
+        department = None
+        appt_date = None
+        appt_time = None
+        
+        # Prefer booking_data (from tool call)
+        if booking_data:
+            patient_name = booking_data.patient_name
+            doctor_name = booking_data.doctor_name
+            department = booking_data.department
+            appt_date = booking_data.appointment_date
+            appt_time = booking_data.appointment_time
+        elif appointment_details:
+            patient_name = appointment_details.patient_name
+            if appointment_details.doctor:
+                doctor_name = f"{appointment_details.doctor.title} {appointment_details.doctor.first_name} {appointment_details.doctor.last_name}".strip()
+            appt_date = appointment_details.appointment_date
+            appt_time = appointment_details.appointment_time
+        
+        # Build summary
+        if patient_name:
+            # Check if caller booked for themselves or someone else
+            if caller.lower() == patient_name.lower():
+                patient_part = "for themselves"
+            else:
+                patient_part = f"for {patient_name}"
+            
+            # Doctor or department
+            if doctor_name:
+                doctor_part = f"with {doctor_name}"
+            elif department:
+                doctor_part = f"in {department} department"
+            else:
+                doctor_part = ""
+            
+            # Date and time
+            datetime_part = ""
+            if appt_date and appt_time:
+                datetime_part = f"on {format_date(appt_date)} at {format_time(appt_time)}"
+            elif appt_date:
+                datetime_part = f"on {format_date(appt_date)}"
+            elif appt_time:
+                datetime_part = f"at {format_time(appt_time)}"
+            
+            summary = f"{caller} called to book an appointment {patient_part}"
+            if doctor_part:
+                summary += f" {doctor_part}"
+            if datetime_part:
+                summary += f" {datetime_part}"
+            
+            return summary
+        else:
+            return f"{caller} called to book an appointment"
+    
+    # 2. DOCTOR INQUIRY
+    elif call_purpose == "doctor_inquiry":
+        # Try to extract doctor name from transcript
+        doctor_mentioned = None
+        for seg in transcript_segments:
+            text_lower = seg.text.lower()
+            if "dr." in text_lower or "doctor" in text_lower:
+                # Simple extraction - find Dr. Name pattern
+                import re
+                match = re.search(r'dr\.?\s+(\w+(?:\s+\w+)?)', text_lower)
+                if match:
+                    doctor_mentioned = "Dr. " + match.group(1).title()
+                    break
+        
+        if doctor_mentioned:
+            return f"{caller} called to inquire about {doctor_mentioned}'s availability and specialization"
+        else:
+            return f"{caller} called to inquire about doctor availability"
+    
+    # 3. EMERGENCY
+    elif call_purpose == "emergency":
+        # Try to extract emergency reason from transcript
+        emergency_reason = None
+        emergency_keywords = ["chest pain", "heart attack", "accident", "breathing", "unconscious", 
+                            "bleeding", "fever", "stroke", "emergency", "urgent"]
+        
+        for seg in transcript_segments:
+            if seg.speaker == "customer":
+                text_lower = seg.text.lower()
+                for keyword in emergency_keywords:
+                    if keyword in text_lower:
+                        emergency_reason = keyword
+                        break
+                if emergency_reason:
+                    break
+        
+        if emergency_reason:
+            return f"{caller} called regarding emergency services for {emergency_reason}"
+        else:
+            return f"{caller} called regarding emergency services"
+    
+    # 4. FOLLOW-UP
+    elif call_purpose == "follow_up":
+        return f"{caller} called for follow-up regarding previous consultation"
+    
+    # 5. GENERAL INQUIRY
+    elif call_purpose == "general_inquiry":
+        # Try to detect what they inquired about
+        inquiry_topics = {
+            "visiting hour": "hospital visiting hours",
+            "timing": "hospital timings",
+            "address": "hospital address",
+            "location": "hospital location",
+            "parking": "parking facilities",
+            "insurance": "insurance and billing",
+            "report": "medical reports",
+            "test": "lab tests",
+        }
+        
+        for seg in transcript_segments:
+            if seg.speaker == "customer":
+                text_lower = seg.text.lower()
+                for keyword, topic in inquiry_topics.items():
+                    if keyword in text_lower:
+                        return f"{caller} called to inquire about {topic}"
+        
+        return f"{caller} called for general inquiry"
+    
+    # 6. DEFAULT - Fallback
+    else:
+        return f"{caller} called Artemis Hospital"
 
 
 def _extract_appointment_details_from_transcript(transcript_segments: List[TranscriptSegment], ucid: str) -> Optional[AppointmentDetails]:
@@ -1101,10 +1363,13 @@ async def _send_interaction_to_rxone(session: TelephonySession) -> None:
     """
     Send call interaction data to RxOne API when call ends.
     
-    This function analyzes the transcript to determine:
+    This function uses:
+    1. CAPTURED BOOKING DATA from Gemini tool call (primary - most accurate)
+    2. Regex extraction as fallback (if tool call didn't happen)
+    
+    Determines:
     - Call purpose (appointment_booking vs general_inquiry)
-    - Call outcome (successful vs failed)
-    - Extract appointment details if booking was made
+    - Call outcome (successful vs failed vs abandoned)
     """
     # Skip if no caller phone (can't send without phone)
     if not session.caller_phone:
@@ -1118,23 +1383,62 @@ async def _send_interaction_to_rxone(session: TelephonySession) -> None:
     
     logger.info(f"[{session.ucid}] 📤 Preparing to send interaction to RxOne API...")
     
+    # =================================================================
+    # PRIORITY 1: Use captured booking data from Gemini tool call
+    # This is the most accurate source - AI extracted structured data
+    # =================================================================
+    appointment_details = None
+    caller_name = "User"
+    
+    if session.captured_booking:
+        logger.info(f"[{session.ucid}] ✅ Using CAPTURED BOOKING DATA from tool call (most accurate)")
+        booking = session.captured_booking
+        
+        # Convert BookingData to AppointmentDetails for RxOne API
+        appointment_details = AppointmentDetails(
+            patient_name=booking.patient_name,
+            age=float(booking.patient_age) if booking.patient_age else None,
+            gender=booking.patient_gender,
+            doctor=parse_doctor_name(booking.doctor_name) if booking.doctor_name else None,
+            appointment_date=booking.appointment_date,
+            appointment_time=booking.appointment_time,
+            additional_notes=booking.department or booking.reason_for_visit or "General consultation"
+        )
+        
+        # Use caller name from captured data
+        caller_name = booking.caller_name or booking.patient_name or "User"
+        
+        logger.info(f"[{session.ucid}]   Patient: {booking.patient_name}, Age: {booking.patient_age}, Gender: {booking.patient_gender}")
+        logger.info(f"[{session.ucid}]   Doctor: {booking.doctor_name}, Date: {booking.appointment_date}, Time: {booking.appointment_time}")
+    else:
+        # =================================================================
+        # FALLBACK: Use regex extraction (less accurate, but better than nothing)
+        # =================================================================
+        logger.info(f"[{session.ucid}] ℹ️ No tool call data - falling back to regex extraction")
+        
+        # Extract caller name from transcript
+        caller_name = _extract_caller_name_from_transcript(session.transcript_segments)
+        if not caller_name:
+            caller_name = "User"
+            logger.info(f"[{session.ucid}] ℹ️ No caller name found - defaulting to 'User'")
+        
+        # Try to extract appointment details via regex
+        appointment_details = _extract_appointment_details_from_transcript(
+            session.transcript_segments, 
+            session.ucid
+        )
+    
     # Analyze transcript to determine call purpose and outcome
     full_transcript = " ".join([seg.text for seg in session.transcript_segments]).lower()
     
-    # Detect call purpose
-    call_purpose = "general_inquiry"
-    appointment_keywords = [
-        "appointment", "booking", "book", "schedule", "slot", "doctor", "consultation",
-        "consult", "dr.", "dr ", "डॉक्टर", "कंसल्टेशन", "अपॉइंटमेंट",
-        "tomorrow", "kal", "today", "aaj", "years old", "saal", "age"
-    ]
-    if any(keyword in full_transcript for keyword in appointment_keywords):
+    # Detect call purpose based on captured data or keywords
+    if session.captured_booking or (appointment_details and appointment_details.patient_name):
         call_purpose = "appointment_booking"
+    else:
+        call_purpose = "general_inquiry"
+        appointment_details = None  # Ensure it's None for general inquiry
     
-    # Detect call outcome based on:
-    # 1. Call duration (very short = abandoned)
-    # 2. Conversation content (confirmation = successful, errors = failed)
-    # 3. Natural ending vs abrupt ending
+    # Detect call outcome
     call_outcome = "successful"
     
     # Calculate call duration
@@ -1142,67 +1446,60 @@ async def _send_interaction_to_rxone(session: TelephonySession) -> None:
     if session.call_start_time and session.call_end_time:
         call_duration_seconds = (session.call_end_time - session.call_start_time).total_seconds()
     
-    # Count meaningful exchanges (how many customer responses)
-    customer_turns = len([seg for seg in session.transcript_segments if seg.speaker == "customer"])
-    
     # Detect abandoned: call duration less than 30 seconds
     if call_duration_seconds < 30:
         call_outcome = "abandoned"
         logger.info(f"[{session.ucid}] ⚠️ Call marked as ABANDONED (duration: {call_duration_seconds}s < 30s)")
     else:
-        # Check conversation content for success/failure indicators
-        success_phrases = ["confirmed", "booked", "appointment has been", "appointment is confirmed", "registered", "see you", "thank you for calling"]
-        failure_phrases = ["sorry", "unable to", "cannot", "not available", "try again later", "no slots"]
-        abrupt_end_phrases = ["hello", "can you hear me", "are you there"]
-        
-        if any(phrase in full_transcript for phrase in success_phrases):
+        # If we have captured booking data, it's definitely successful
+        if session.captured_booking:
             call_outcome = "successful"
-        elif any(phrase in full_transcript for phrase in failure_phrases):
-            call_outcome = "failed"
         else:
-            # Check if call ended abruptly (last customer message is very short or confused)
-            last_customer_msg = ""
-            for seg in reversed(session.transcript_segments):
-                if seg.speaker == "customer":
-                    last_customer_msg = seg.text.lower()
-                    break
+            # Check conversation content for success/failure indicators
+            success_phrases = ["confirmed", "booked", "appointment has been", "appointment is confirmed", "registered", "see you", "thank you for calling"]
+            failure_phrases = ["sorry", "unable to", "cannot", "not available", "try again later", "no slots"]
+            abrupt_end_phrases = ["hello", "can you hear me", "are you there"]
             
-            # If last customer message is just one word or sounds confused, might be abandoned
-            if len(last_customer_msg.split()) <= 2 and any(phrase in last_customer_msg for phrase in abrupt_end_phrases):
-                call_outcome = "abandoned"
+            if any(phrase in full_transcript for phrase in success_phrases):
+                call_outcome = "successful"
+            elif any(phrase in full_transcript for phrase in failure_phrases):
+                call_outcome = "failed"
+            else:
+                # Check if call ended abruptly
+                last_customer_msg = ""
+                for seg in reversed(session.transcript_segments):
+                    if seg.speaker == "customer":
+                        last_customer_msg = seg.text.lower()
+                        break
+                
+                if len(last_customer_msg.split()) <= 2 and any(phrase in last_customer_msg for phrase in abrupt_end_phrases):
+                    call_outcome = "abandoned"
     
-    # Extract caller name from transcript - default to "User" if not found
-    caller_name = _extract_caller_name_from_transcript(session.transcript_segments)
-    if not caller_name:
-        caller_name = "User"
-        logger.info(f"[{session.ucid}] ℹ️ No caller name found - defaulting to 'User'")
-    
-    # Always try to extract appointment details (even if call_purpose wasn't detected as booking)
-    # This helps catch cases where keywords weren't detected but booking info exists
-    appointment_details = _extract_appointment_details_from_transcript(
-        session.transcript_segments, 
-        session.ucid
+    # Generate enhanced transcript summary based on call purpose
+    transcript_summary = _generate_enhanced_summary(
+        caller_name=caller_name,
+        call_purpose=call_purpose,
+        booking_data=session.captured_booking,
+        appointment_details=appointment_details,
+        transcript_segments=session.transcript_segments
     )
     
-    # RxOne API requires appointment_booking_details when call_purpose is 'appointment_booking'
-    # If we have appointment details, set call_purpose to appointment_booking
-    # If we don't have appointment details but detected booking keywords, set to general_inquiry
-    if appointment_details and appointment_details.patient_name:
-        call_purpose = "appointment_booking"
-    else:
-        # No appointment details extracted - must be general_inquiry
-        # (RxOne rejects appointment_booking without details)
-        call_purpose = "general_inquiry"
-        appointment_details = None  # Ensure it's None
-    
-    # Generate transcript summary
-    transcript_summary = ""
-    if session.transcript_segments:
-        # Get first agent response as context
-        for seg in session.transcript_segments:
-            if seg.speaker == "agent":
-                transcript_summary = seg.text[:100] + "..." if len(seg.text) > 100 else seg.text
-                break
+    # =================================================================
+    # Save complete transcript to transcripts folder
+    # =================================================================
+    try:
+        call_transcript = CallTranscript(
+            call_id=session.ucid,
+            caller_phone=session.caller_phone,
+            call_start_time=session.call_start_time.isoformat() if session.call_start_time else "",
+            call_end_time=session.call_end_time.isoformat() if session.call_end_time else "",
+            call_duration_seconds=int(call_duration_seconds),
+            segments=[{"speaker": seg.speaker, "text": seg.text} for seg in session.transcript_segments],
+            booking_data=session.captured_booking.to_dict() if session.captured_booking else None
+        )
+        save_call_transcript(call_transcript)
+    except Exception as e:
+        logger.error(f"[{session.ucid}] ⚠️ Failed to save transcript: {e}")
     
     # Get RxOne client and send
     try:
@@ -1224,6 +1521,7 @@ async def _send_interaction_to_rxone(session: TelephonySession) -> None:
         
         if result.get("success"):
             logger.info(f"[{session.ucid}] ✅ Successfully sent interaction to RxOne API")
+            logger.info(f"[{session.ucid}]   Data source: {'TOOL CALL (accurate)' if session.captured_booking else 'REGEX (fallback)'}")
         else:
             logger.error(f"[{session.ucid}] ❌ Failed to send to RxOne API: {result.get('error')}")
             
@@ -1286,6 +1584,7 @@ async def handle_client(client_ws, path: str):
         vad_silence_ms=300,
         vad_prefix_ms=400,
         activity_handling="START_OF_ACTIVITY_INTERRUPTS",
+        tools=GEMINI_TOOLS,  # Enable booking capture tool
     )
 
     # Create session with temporary ucid until 'start' arrives

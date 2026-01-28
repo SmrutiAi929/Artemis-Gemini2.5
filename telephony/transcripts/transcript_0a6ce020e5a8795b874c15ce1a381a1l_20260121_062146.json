@@ -1,0 +1,49 @@
+{
+  "call_id": "0a6ce020e5a8795b874c15ce1a381a1l",
+  "caller_phone": "09999984076",
+  "call_start_time": "2026-01-21T11:50:47.557870+05:30",
+  "call_end_time": "2026-01-21T11:51:46.877315+05:30",
+  "call_duration_seconds": 59,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "shan Mehta"
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "want to book an appointment."
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    }
+  ],
+  "booking_data": {
+    "call_id": "0a6ce020e5a8795b874c15ce1a381a1l",
+    "caller_phone": "09999984076",
+    "caller_name": "Amit",
+    "patient_name": "Amit",
+    "patient_age": 45,
+    "patient_gender": "male",
+    "doctor_name": "",
+    "department": "Internal Medicine",
+    "appointment_date": "2026-01-21",
+    "appointment_time": "11:00",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-21T11:50:50.861266+05:30",
+    "booking_confirmed": true
+  }
+}

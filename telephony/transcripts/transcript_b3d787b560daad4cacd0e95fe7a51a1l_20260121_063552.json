@@ -1,0 +1,101 @@
+{
+  "call_id": "b3d787b560daad4cacd0e95fe7a51a1l",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-21T12:03:38.331447+05:30",
+  "call_end_time": "2026-01-21T12:05:52.709394+05:30",
+  "call_duration_seconds": 134,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is Gaurav."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "दिखाऊं?"
+    },
+    {
+      "speaker": "agent",
+      "text": " mein?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", बता दीजिए, कौन-कौन से डॉक्टर अवेलेबल है, आपके पास।"
+    },
+    {
+      "speaker": "agent",
+      "text": " chahenge?"
+    },
+    {
+      "speaker": "customer",
+      "text": ". विवेक गुरुर है, टाइम से बता दीजिए।"
+    },
+    {
+      "speaker": "agent",
+      "text": " karega?"
+    },
+    {
+      "speaker": "customer",
+      "text": "2:00 की अपointemnt ले लीजिए।"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "ेंट का नाम कार्तिक है, 22 साल हैं।"
+    },
+    {
+      "speaker": "agent",
+      "text": " ya female?"
+    },
+    {
+      "speaker": "customer",
+      "text": "त्मा को क्वेश्चन डिटेल्स बताएंगे क्या?"
+    },
+    {
+      "speaker": "agent",
+      "text": " hain?"
+    },
+    {
+      "speaker": "customer",
+      "text": "भी देख के बताएंगे पेशेंट की डिटेल्स आपने क्या लिए है?"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "म्"
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "b3d787b560daad4cacd0e95fe7a51a1l",
+    "caller_phone": "08006187577",
+    "caller_name": "Gouri",
+    "patient_name": "Kartik",
+    "patient_age": 22,
+    "patient_gender": "male",
+    "doctor_name": "Dr. Vivek Barun",
+    "department": "",
+    "appointment_date": "2026-01-21",
+    "appointment_time": "14:00",
+    "reason_for_visit": "headache",
+    "special_requests": "",
+    "captured_at": "2026-01-21T12:05:47.612982+05:30",
+    "booking_confirmed": true
+  }
+}

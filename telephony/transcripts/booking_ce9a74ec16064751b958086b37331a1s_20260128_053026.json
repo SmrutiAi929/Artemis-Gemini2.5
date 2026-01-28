@@ -1,0 +1,16 @@
+{
+  "call_id": "ce9a74ec16064751b958086b37331a1s",
+  "caller_phone": "08006187577",
+  "caller_name": "Gouri",
+  "patient_name": "Riya",
+  "patient_age": 30,
+  "patient_gender": "female",
+  "doctor_name": "Dr. Veenu Agarwal",
+  "department": "",
+  "appointment_date": "2026-01-28",
+  "appointment_time": "14:30",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-28T11:00:26.581220+05:30",
+  "booking_confirmed": true
+}

@@ -1,0 +1,14 @@
+{
+  "call_id": "a421f4a349225a69cad7a23a61791a1s",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-28T11:02:47.200540+05:30",
+  "call_end_time": "2026-01-28T11:03:04.871855+05:30",
+  "call_duration_seconds": 17,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    }
+  ],
+  "booking_data": null
+}

@@ -1,0 +1,97 @@
+{
+  "call_id": "68ef454089586e5c5654fedd6b191a1r",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-27T11:07:51.988867+05:30",
+  "call_end_time": "2026-01-27T11:09:48.595149+05:30",
+  "call_duration_seconds": 116,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is Gouri."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "for eye doctor, can you please suggest some?"
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is Priya."
+    },
+    {
+      "speaker": "agent",
+      "text": " and gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "6 and female"
+    },
+    {
+      "speaker": "agent",
+      "text": " an appointment?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", can you please suggest some timings time slot available for Dr. Vishal Arora?"
+    },
+    {
+      "speaker": "agent",
+      "text": " like?"
+    },
+    {
+      "speaker": "customer",
+      "text": "you tell me all the time slots available for today?"
+    },
+    {
+      "speaker": "agent",
+      "text": " you prefer?"
+    },
+    {
+      "speaker": "customer",
+      "text": ":30 p.m. today."
+    },
+    {
+      "speaker": "agent",
+      "text": " correct?"
+    },
+    {
+      "speaker": "customer",
+      "text": "yes."
+    },
+    {
+      "speaker": "customer",
+      "text": "y"
+    },
+    {
+      "speaker": "agent",
+      "text": "Alvida."
+    }
+  ],
+  "booking_data": {
+    "call_id": "68ef454089586e5c5654fedd6b191a1r",
+    "caller_phone": "08006187577",
+    "caller_name": "Gauri",
+    "patient_name": "Priya",
+    "patient_age": 16,
+    "patient_gender": "female",
+    "doctor_name": "Dr. Vishal Arora",
+    "department": "",
+    "appointment_date": "2026-01-27",
+    "appointment_time": "13:30",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-27T11:09:39.618187+05:30",
+    "booking_confirmed": true
+  }
+}

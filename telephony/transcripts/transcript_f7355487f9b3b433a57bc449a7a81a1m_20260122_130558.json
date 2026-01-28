@@ -1,0 +1,158 @@
+{
+  "call_id": "f7355487f9b3b433a57bc449a7a81a1m",
+  "caller_phone": "09971113297",
+  "call_start_time": "2026-01-22T18:32:50.616555+05:30",
+  "call_end_time": "2026-01-22T18:35:58.635688+05:30",
+  "call_duration_seconds": 188,
+  "segments": [
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "for it?"
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "'m Rohan."
+    },
+    {
+      "speaker": "agent",
+      "text": " department?"
+    },
+    {
+      "speaker": "customer",
+      "text": "am looking for a sexologist."
+    },
+    {
+      "speaker": "customer",
+      "text": "fertility in in infertility department"
+    },
+    {
+      "speaker": "agent",
+      "text": " availability?"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "customer",
+      "text": "want to know about there scope of services."
+    },
+    {
+      "speaker": "customer",
+      "text": "what diseases that treat like that."
+    },
+    {
+      "speaker": "agent",
+      "text": " condition?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", low sperm count."
+    },
+    {
+      "speaker": "agent",
+      "text": " today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "cost of the test."
+    },
+    {
+      "speaker": "agent",
+      "text": " for you?"
+    },
+    {
+      "speaker": "customer",
+      "text": "is the fees?"
+    },
+    {
+      "speaker": "agent",
+      "text": " department?"
+    },
+    {
+      "speaker": "customer",
+      "text": "doctor will do?"
+    },
+    {
+      "speaker": "agent",
+      "text": " her?"
+    },
+    {
+      "speaker": "customer",
+      "text": "no"
+    },
+    {
+      "speaker": "customer",
+      "text": "want a male doctor."
+    },
+    {
+      "speaker": "agent",
+      "text": " for tomorrow?"
+    },
+    {
+      "speaker": "customer",
+      "text": "bucket"
+    },
+    {
+      "speaker": "agent",
+      "text": " for tomorrow?"
+    },
+    {
+      "speaker": "customer",
+      "text": "9 a.m."
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "ohan"
+    },
+    {
+      "speaker": "agent",
+      "text": " and gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "3 male"
+    },
+    {
+      "speaker": "customer",
+      "text": "3 male"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "customer",
+      "text": "बुकर"
+    },
+    {
+      "speaker": "customer",
+      "text": "भी मेड में, चेक आउट कर रहा है।"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    }
+  ],
+  "booking_data": null
+}

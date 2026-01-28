@@ -1,0 +1,109 @@
+{
+  "call_id": "8a13b1474c0c1c309692b1cac86e1a1l",
+  "caller_phone": "09556091099",
+  "call_start_time": "2026-01-21T09:44:37.655187+05:30",
+  "call_end_time": "2026-01-21T09:46:08.617613+05:30",
+  "call_duration_seconds": 90,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is Barsa."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "want the consultation with doctor Seema Dhir."
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is Puja."
+    },
+    {
+      "speaker": "agent",
+      "text": " age?"
+    },
+    {
+      "speaker": "customer",
+      "text": "5"
+    },
+    {
+      "speaker": "agent",
+      "text": " gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "female"
+    },
+    {
+      "speaker": "agent",
+      "text": " correct?"
+    },
+    {
+      "speaker": "customer",
+      "text": "bulk consultation for her today"
+    },
+    {
+      "speaker": "agent",
+      "text": " today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "00"
+    },
+    {
+      "speaker": "agent",
+      "text": " say?"
+    },
+    {
+      "speaker": "customer",
+      "text": "डी कॉल।"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "customer",
+      "text": "your consultation for Puja today."
+    },
+    {
+      "speaker": "agent",
+      "text": " correct?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", correct."
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "8a13b1474c0c1c309692b1cac86e1a1l",
+    "caller_phone": "09556091099",
+    "caller_name": "Pooja",
+    "patient_name": "Pooja",
+    "patient_age": 25,
+    "patient_gender": "female",
+    "doctor_name": "Dr. Seema Dhir",
+    "department": "Internal Medicine",
+    "appointment_date": "2026-01-21",
+    "appointment_time": "15:00",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-21T09:46:03.557426+05:30",
+    "booking_confirmed": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "call_id": "445a800f4afe395aee588ff744b21a1l",
+  "caller_phone": "09999984076",
+  "caller_name": "Gulshan Mehta",
+  "patient_name": "Rohit Sharma",
+  "patient_age": 35,
+  "patient_gender": "male",
+  "doctor_name": "Dr. DK Jhamb",
+  "department": "",
+  "appointment_date": "2026-01-23",
+  "appointment_time": "15:00",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-21T11:53:48.143188+05:30",
+  "booking_confirmed": true
+}

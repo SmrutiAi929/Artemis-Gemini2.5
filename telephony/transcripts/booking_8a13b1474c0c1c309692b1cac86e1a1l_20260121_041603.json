@@ -1,0 +1,16 @@
+{
+  "call_id": "8a13b1474c0c1c309692b1cac86e1a1l",
+  "caller_phone": "09556091099",
+  "caller_name": "Barsa",
+  "patient_name": "Pooja",
+  "patient_age": 25,
+  "patient_gender": "female",
+  "doctor_name": "Dr. Seema Dhir",
+  "department": "Internal Medicine",
+  "appointment_date": "2026-01-21",
+  "appointment_time": "15:00",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-21T09:46:03.557426+05:30",
+  "booking_confirmed": true
+}
