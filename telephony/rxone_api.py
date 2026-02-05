@@ -363,14 +363,15 @@ class RxOneClient:
         transcript_segments: Optional[List[TranscriptSegment]] = None,
         transcript_summary: str = "",
         appointment_details: Optional[AppointmentDetails] = None,
-        language: str = "en-IN"
+        language: str = "en-IN",
+        raw_data: Optional[Dict[str, Any]] = None
     ) -> Dict[str, Any]:
         """
         Save an interaction (call) to RxOne.
         
         Args:
             caller_phone: Caller's phone number
-            call_id: Call ID from telephony provider (Exotel call_sid/stream_sid)
+            call_id: Call ID from telephony provider (Exotel call_sid)
             caller_name: Caller's name (if collected)
             call_purpose: Purpose of call (appointment_booking, general_inquiry, etc.)
             call_outcome: Outcome (successful, failed, abandoned)
@@ -380,6 +381,7 @@ class RxOneClient:
             transcript_summary: Brief summary of the call
             appointment_details: Booking details if appointment was made
             language: Language of conversation (en-IN, hi-IN)
+            raw_data: Raw JSON metadata from telephony provider (e.g., Exotel start event)
         
         Returns:
             API response as dict
@@ -459,6 +461,7 @@ class RxOneClient:
         payload = {
             "user_id": self.config.USER_ID,  # Fixed: 77071afc-6bcc-4b15-8b93-31c4933dc93b
             "agent_id": self.config.AGENT_ID,  # Fixed: 6957df5e1475506fbd890364
+            "call_sid": call_id,
             "caller_name": caller_name or "",
             "phone": phone,
             "email": None,
@@ -478,7 +481,8 @@ class RxOneClient:
             "meta": {
                 "channel": "voice_ai",
                 "source": "artemis_telephony",
-                "language": language
+                "language": language,
+                "raw_data": raw_data
             }
         }
         

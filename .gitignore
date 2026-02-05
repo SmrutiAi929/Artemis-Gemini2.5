@@ -10,3 +10,6 @@ telephony/logs/
 # IDE
 .cursor/
 .vscode/
+
+# Data
+telephony/transcripts/

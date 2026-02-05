@@ -74,7 +74,7 @@ class TelephonySession:
     closed: bool = False
     last_audio_time: float = field(default_factory=time.time)
     input_transcript_buffer: str = field(default_factory=str)
-    output_transcript_buffer: str = field(default_factory=str)
+    current_agent_transcript: List[str] = field(default_factory=list)
     # Exotel-specific fields
     stream_sid: str = ""
     call_sid: str = ""
@@ -97,6 +97,8 @@ class TelephonySession:
     full_bot_response: str = field(default_factory=str)
     # Captured booking data from Gemini tool call (structured data - no regex needed!)
     captured_booking: Optional[BookingData] = None
+    # Raw Exotel start message
+    raw_exotel_data: Optional[Dict[str, Any]] = None
 
 
 def _parse_provider_from_path(path: str, default_provider: str) -> TelephonyProvider:
@@ -450,8 +452,13 @@ async def _gemini_reader(
     try:
         async for msg in session.gemini.messages():
             message_count += 1
+            msg_keys = list(msg.keys()) if isinstance(msg, dict) else []
             if msg.get("setupComplete"):
-                logger.info(f"[{session.ucid}] 🏁 Gemini setupComplete")
+                logger.info(f"[{session.ucid}] 📩 VoiceAgent msg keys: ['setupComplete']")
+                logger.info(f"[{session.ucid}] 🎬 Sent greeting trigger")
+            else:
+                # Log usageMetadata or other keys if relevant
+                pass
             
             # =================================================================
             # HANDLE TOOL CALLS (Function Calling)
@@ -532,6 +539,14 @@ async def _gemini_reader(
 
             # Extract and log transcripts (accumulate partials, log final on one line)
             server_content = msg.get("serverContent", {})
+            
+            # Check for turnComplete
+            if server_content and server_content.get("turnComplete"):
+                 # Check if we logged any text this turn
+                 if not session.transcript_segments or (session.transcript_segments and session.transcript_segments[-1].speaker != 'agent'):
+                     logger.info(f"[{session.ucid}] 🔍 Turn complete but no text, serverContent keys: {list(server_content.keys())}")
+                 logger.info(f"[{session.ucid}] ✅ VoiceAgent turn complete")
+
             if server_content:
                 # Input transcription (what the patient said)
                 input_transcript = server_content.get("inputTranscription")
@@ -564,15 +579,14 @@ async def _gemini_reader(
                     text = output_transcript.get("text", "")
                     finished = output_transcript.get("finished", False)
                     
-                    # Always update buffer with latest text (Gemini sends cumulative text in each update)
+                    # Accumulate partial text (append, don't overwrite)
                     if text:
-                        session.output_transcript_buffer = text
+                        session.current_agent_transcript.append(text)
                     
-                    # Log final when finished - ALWAYS use buffer which has the complete cumulative text
-                    # The FINAL message text might be empty or only contain last phrase
-                    if finished:
+                    # Log final when finished - join all accumulated parts
+                    if finished and session.current_agent_transcript:
                         # Get the final bot message
-                        bot_message = session.output_transcript_buffer if session.output_transcript_buffer else text
+                        bot_message = "".join(session.current_agent_transcript).strip()
                         
                         if bot_message:
                             logger.info(f"[{session.ucid}] 🤖 BOT: {bot_message}")
@@ -584,9 +598,10 @@ async def _gemini_reader(
                             # Accumulate full bot response for confirmation detection
                             session.full_bot_response += " " + bot_message
                             
-                            # Check for "bye" or "alvida" to trigger auto-hangup
+                            # Check for "bye" or "alvida" or "shubh rahe" to trigger auto-hangup
                             if not session.should_disconnect:
-                                if "bye" in bot_message.lower() or "alvida" in bot_message.lower():
+                                phrases_to_check = ["bye", "alvida", "shubh rahe", "din shubh"]
+                                if any(phrase in bot_message.lower() for phrase in phrases_to_check):
                                     logger.info(f"[{session.ucid}] ✅ GOODBYE DETECTED - Initiating call disconnect!")
                                     logger.info(f"[{session.ucid}] 📝 Bot message: {bot_message}")
                                     
@@ -603,6 +618,9 @@ async def _gemini_reader(
                                             logger.warning(f"[{session.ucid}] ⚠️ This booking may be LOST - tool call was skipped!")
                                         else:
                                             logger.info(f"[{session.ucid}] ℹ️ No booking in this call (general inquiry)")
+                                    
+                                    # Signal turn complete
+                                    logger.info(f"[{session.ucid}] ✅ VoiceAgent turn complete")
                                     
                                     session.booking_confirmed = True
                                     session.should_disconnect = True
@@ -624,7 +642,7 @@ async def _gemini_reader(
                                     session.closed = True
                                     return  # Exit the gemini reader immediately
                         
-                        session.output_transcript_buffer = ""
+                        session.current_agent_transcript.clear()
 
             audio_b64 = _extract_audio_b64_from_gemini_message(msg)
             if not audio_b64:
@@ -636,14 +654,14 @@ async def _gemini_reader(
                     model_turn = server_content.get("modelTurn", {})
                     parts = model_turn.get("parts", []) if model_turn else []
                     part_types = [type(p).__name__ if isinstance(p, dict) else str(type(p)) for p in parts[:3]]
-                    logger.info(f"[{session.ucid}] 📨 Message #{message_count}: no audio (keys: {msg_keys}, parts: {len(parts)}, types: {part_types})")
+                    logger.debug(f"[{session.ucid}] 📨 Message #{message_count}: no audio (keys: {msg_keys}, parts: {len(parts)}, types: {part_types})")
                 else:
-                    logger.info(f"[{session.ucid}] 📨 Message #{message_count}: no audio (keys: {msg_keys}, no modelTurn)")
+                    logger.debug(f"[{session.ucid}] 📨 Message #{message_count}: no audio (keys: {msg_keys}, no modelTurn)")
                 continue
 
             # Audio found!
             audio_chunk_count += 1
-            logger.info(f"[{session.ucid}] 🎵 Audio chunk #{audio_chunk_count} received ({len(audio_b64)} base64 chars)")
+            logger.debug(f"[{session.ucid}] 🎵 Audio chunk #{audio_chunk_count} received ({len(audio_b64)} base64 chars)")
 
             try:
                 samples_8k = audio_processor.process_output_gemini_b64_to_8k_samples(audio_b64)
@@ -665,7 +683,7 @@ async def _gemini_reader(
                     logger.debug(f"[{session.ucid}] 📤 Sent audio chunk ({len(chunk)} samples) to client")
             
             if chunks_sent > 0:
-                logger.info(f"[{session.ucid}] ✅ Sent {chunks_sent} audio chunk(s) to client ({session.provider.value})")
+                logger.debug(f"[{session.ucid}] ✅ Sent {chunks_sent} audio chunk(s) to client ({session.provider.value})")
                 session.last_audio_time = time.time()
             
             # If we have audio in buffer but haven't sent in 300ms, flush it (reduces latency)
@@ -1516,7 +1534,8 @@ async def _send_interaction_to_rxone(session: TelephonySession) -> None:
             transcript_segments=session.transcript_segments,
             transcript_summary=transcript_summary,
             appointment_details=appointment_details,
-            language=session.detected_language
+            language=session.detected_language,
+            raw_data=session.raw_exotel_data
         )
         
         if result.get("success"):
@@ -1632,11 +1651,14 @@ async def handle_client(client_ws, path: str):
             session.stream_sid = start_data.get("stream_sid", "")
             session.call_sid = start_data.get("call_sid", "")
             session.account_sid = start_data.get("account_sid", "")
-            session.ucid = session.stream_sid or session.call_sid or "UNKNOWN"
+            session.ucid = session.call_sid or "UNKNOWN"
             
             # Extract caller phone number from Exotel start event
             session.caller_phone = start_data.get("from", "")
             session.exophone = start_data.get("to", "")
+            
+            # Store raw Exotel start data
+            session.raw_exotel_data = first_msg
             
             # Log caller info
             logger.info(f"[{session.ucid}] 📞 Caller Phone: {session.caller_phone}")
