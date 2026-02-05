@@ -1,0 +1,109 @@
+{
+  "call_id": "1b72f60dc6d366b29884effc7b201a1l",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-21T11:32:01.270775+05:30",
+  "call_end_time": "2026-01-21T11:34:15.391331+05:30",
+  "call_duration_seconds": 134,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is Gouri."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "you please suggest me some doctors for eyes?"
+    },
+    {
+      "speaker": "agent",
+      "text": " doctor?"
+    },
+    {
+      "speaker": "customer",
+      "text": "you please tell me some doctors?"
+    },
+    {
+      "speaker": "agent",
+      "text": " of them?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Arora."
+    },
+    {
+      "speaker": "agent",
+      "text": " to book?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", can you please book the appointment slot for 11:30?"
+    },
+    {
+      "speaker": "customer",
+      "text": "7000"
+    },
+    {
+      "speaker": "agent",
+      "text": " correct?"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is Sneha."
+    },
+    {
+      "speaker": "agent",
+      "text": " and gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "1 female"
+    },
+    {
+      "speaker": "agent",
+      "text": " this correct?"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "customer",
+      "text": "a"
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "1b72f60dc6d366b29884effc7b201a1l",
+    "caller_phone": "08006187577",
+    "caller_name": "Sneha",
+    "patient_name": "Sneha",
+    "patient_age": 21,
+    "patient_gender": "female",
+    "doctor_name": "Dr. Vishal Arora",
+    "department": "",
+    "appointment_date": "2026-01-21",
+    "appointment_time": "11:30",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-21T11:34:10.321129+05:30",
+    "booking_confirmed": true
+  }
+}

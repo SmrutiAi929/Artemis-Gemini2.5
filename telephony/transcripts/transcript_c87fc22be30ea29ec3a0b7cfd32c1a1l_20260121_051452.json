@@ -1,0 +1,85 @@
+{
+  "call_id": "c87fc22be30ea29ec3a0b7cfd32c1a1l",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-21T10:43:14.774286+05:30",
+  "call_end_time": "2026-01-21T10:44:52.799965+05:30",
+  "call_duration_seconds": 98,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "is Gauri."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "for some Ob-gyn doctor, can you please suggest some?"
+    },
+    {
+      "speaker": "agent",
+      "text": " in mind?"
+    },
+    {
+      "speaker": "customer",
+      "text": "you have Doctor Mita Agarwal appointment for today?"
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "हां।"
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "4"
+    },
+    {
+      "speaker": "agent",
+      "text": " gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "?"
+    },
+    {
+      "speaker": "agent",
+      "text": " to book?"
+    },
+    {
+      "speaker": "customer",
+      "text": "a slot for 2:30 p.m."
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "c87fc22be30ea29ec3a0b7cfd32c1a1l",
+    "caller_phone": "08006187577",
+    "caller_name": "Gauri",
+    "patient_name": "Neha",
+    "patient_age": 24,
+    "patient_gender": "female",
+    "doctor_name": "Dr. Nutan Aggarwal",
+    "department": "",
+    "appointment_date": "2026-01-21",
+    "appointment_time": "14:30",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-21T10:44:47.744160+05:30",
+    "booking_confirmed": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "call_id": "2a6796ba13f3b8dadb7149ff83411a1l",
+  "caller_phone": "08006187577",
+  "caller_name": "Alok",
+  "patient_name": "Alok",
+  "patient_age": 59,
+  "patient_gender": "male",
+  "doctor_name": "Dr. DK Jhamb",
+  "department": "",
+  "appointment_date": "2026-01-21",
+  "appointment_time": "12:00",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-21T11:35:49.032737+05:30",
+  "booking_confirmed": true
+}

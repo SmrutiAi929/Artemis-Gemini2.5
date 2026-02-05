@@ -1,0 +1,117 @@
+{
+  "call_id": "b53d9ce6b79cb54e5923c38397431a1l",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-21T14:56:52.698057+05:30",
+  "call_end_time": "2026-01-21T14:58:44.278446+05:30",
+  "call_duration_seconds": 111,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "customer",
+      "text": "ita Nikita"
+    },
+    {
+      "speaker": "agent",
+      "text": " hoon?"
+    },
+    {
+      "speaker": "customer",
+      "text": "for eye doctor"
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "son name is Neha."
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "years"
+    },
+    {
+      "speaker": "agent",
+      "text": "And gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "y N."
+    },
+    {
+      "speaker": "agent",
+      "text": " an appointment?"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "customer",
+      "text": "you tell me some another time?"
+    },
+    {
+      "speaker": "customer",
+      "text": "for evening time."
+    },
+    {
+      "speaker": "agent",
+      "text": " for you?"
+    },
+    {
+      "speaker": "customer",
+      "text": "there any Is any doctor available today at evening?"
+    },
+    {
+      "speaker": "agent",
+      "text": " slot?"
+    },
+    {
+      "speaker": "customer",
+      "text": "you please book slot at 4:30?"
+    },
+    {
+      "speaker": "agent",
+      "text": " correct?"
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "b53d9ce6b79cb54e5923c38397431a1l",
+    "caller_phone": "08006187577",
+    "caller_name": "Nikita",
+    "patient_name": "Neha",
+    "patient_age": 5,
+    "patient_gender": "female",
+    "doctor_name": "",
+    "department": "",
+    "appointment_date": "2026-01-21",
+    "appointment_time": "16:30",
+    "reason_for_visit": "",
+    "special_requests": "Ophthalmology appointment",
+    "captured_at": "2026-01-21T14:58:39.266747+05:30",
+    "booking_confirmed": true
+  }
+}

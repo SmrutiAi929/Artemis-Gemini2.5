@@ -1,0 +1,93 @@
+{
+  "call_id": "d1ee759d341373fad17fa073e3581a1n",
+  "caller_phone": "09556091099",
+  "call_start_time": "2026-01-23T11:47:24.933297+05:30",
+  "call_end_time": "2026-01-23T11:49:00.302416+05:30",
+  "call_duration_seconds": 95,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is Sima."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "है?"
+    },
+    {
+      "speaker": "agent",
+      "text": " kya hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "ن کا نام ساحل۔"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "हिल के 10 साल"
+    },
+    {
+      "speaker": "agent",
+      "text": " ya female?"
+    },
+    {
+      "speaker": "customer",
+      "text": "male"
+    },
+    {
+      "speaker": "agent",
+      "text": " hain?"
+    },
+    {
+      "speaker": "customer",
+      "text": "ेशन हो सकती है?"
+    },
+    {
+      "speaker": "agent",
+      "text": " ka appointment?"
+    },
+    {
+      "speaker": "customer",
+      "text": "he."
+    },
+    {
+      "speaker": "agent",
+      "text": " hain?"
+    },
+    {
+      "speaker": "customer",
+      "text": "जी"
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "d1ee759d341373fad17fa073e3581a1n",
+    "caller_phone": "09556091099",
+    "caller_name": "Seema",
+    "patient_name": "Sahil",
+    "patient_age": 10,
+    "patient_gender": "male",
+    "doctor_name": "Dr. Rajiv Chhabra",
+    "department": "",
+    "appointment_date": "2026-01-24",
+    "appointment_time": "10:00",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-23T11:48:55.316681+05:30",
+    "booking_confirmed": true
+  }
+}

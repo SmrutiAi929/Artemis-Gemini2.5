@@ -1,0 +1,34 @@
+{
+  "call_id": "834edc3995fba6b43201b6a39a171a1l",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-21T14:38:13.540989+05:30",
+  "call_end_time": "2026-01-21T14:38:55.117046+05:30",
+  "call_duration_seconds": 41,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "hijo."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "ahi Sनेहा, Myno diagonal."
+    },
+    {
+      "speaker": "customer",
+      "text": "ya ho? kya ho?"
+    },
+    {
+      "speaker": "agent",
+      "text": " you?"
+    }
+  ],
+  "booking_data": null
+}

@@ -1,0 +1,73 @@
+{
+  "call_id": "29fef1327ea0fbda972a02c3de231a1l",
+  "caller_phone": "09556091099",
+  "call_start_time": "2026-01-21T11:45:25.004384+05:30",
+  "call_end_time": "2026-01-21T11:46:37.203340+05:30",
+  "call_duration_seconds": 72,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is Samir."
+    },
+    {
+      "speaker": "agent",
+      "text": " hoon?"
+    },
+    {
+      "speaker": "customer",
+      "text": "कर देंगे। क्या आप टुडे"
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "customer",
+      "text": "person name is Soumya."
+    },
+    {
+      "speaker": "agent",
+      "text": " gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "2 and a female"
+    },
+    {
+      "speaker": "agent",
+      "text": " correct?"
+    },
+    {
+      "speaker": "customer",
+      "text": "correct."
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "29fef1327ea0fbda972a02c3de231a1l",
+    "caller_phone": "09556091099",
+    "caller_name": "Sameer",
+    "patient_name": "Soumya",
+    "patient_age": 22,
+    "patient_gender": "female",
+    "doctor_name": "Dr. Nalini Bajaj",
+    "department": "",
+    "appointment_date": "2026-01-21",
+    "appointment_time": "12:00",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-21T11:46:32.065617+05:30",
+    "booking_confirmed": true
+  }
+}

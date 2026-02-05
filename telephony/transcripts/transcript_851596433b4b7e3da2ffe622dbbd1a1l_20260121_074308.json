@@ -1,0 +1,101 @@
+{
+  "call_id": "851596433b4b7e3da2ffe622dbbd1a1l",
+  "caller_phone": "09556091099",
+  "call_start_time": "2026-01-21T13:10:51.541012+05:30",
+  "call_end_time": "2026-01-21T13:13:08.939426+05:30",
+  "call_duration_seconds": 137,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Kumar"
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "you tell me, what is the where is the location of your medical?"
+    },
+    {
+      "speaker": "agent",
+      "text": " else?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", I want to book a consultation for Dr. Arpit Jain."
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", the patient turn name is Sameer Ansari."
+    },
+    {
+      "speaker": "agent",
+      "text": " age?"
+    },
+    {
+      "speaker": "customer",
+      "text": "2"
+    },
+    {
+      "speaker": "agent",
+      "text": " gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "äl"
+    },
+    {
+      "speaker": "agent",
+      "text": " for you?"
+    },
+    {
+      "speaker": "customer",
+      "text": "want to consult him in Friday."
+    },
+    {
+      "speaker": "agent",
+      "text": " on Friday?"
+    },
+    {
+      "speaker": "customer",
+      "text": "12:00 p.m."
+    },
+    {
+      "speaker": "agent",
+      "text": " correct?"
+    },
+    {
+      "speaker": "customer",
+      "text": "correct."
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "851596433b4b7e3da2ffe622dbbd1a1l",
+    "caller_phone": "09556091099",
+    "caller_name": "Kumar",
+    "patient_name": "Samir Ansari",
+    "patient_age": 32,
+    "patient_gender": "male",
+    "doctor_name": "Dr. Arpit Jain",
+    "department": "",
+    "appointment_date": "2026-01-23",
+    "appointment_time": "12:00",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-21T13:13:03.906521+05:30",
+    "booking_confirmed": true
+  }
+}

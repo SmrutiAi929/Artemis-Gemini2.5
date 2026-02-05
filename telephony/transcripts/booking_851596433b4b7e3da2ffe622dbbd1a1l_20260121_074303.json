@@ -1,0 +1,16 @@
+{
+  "call_id": "851596433b4b7e3da2ffe622dbbd1a1l",
+  "caller_phone": "09556091099",
+  "caller_name": "Kumar",
+  "patient_name": "Samir Ansari",
+  "patient_age": 32,
+  "patient_gender": "male",
+  "doctor_name": "Dr. Arpit Jain",
+  "department": "",
+  "appointment_date": "2026-01-23",
+  "appointment_time": "12:00",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-21T13:13:03.906521+05:30",
+  "booking_confirmed": true
+}

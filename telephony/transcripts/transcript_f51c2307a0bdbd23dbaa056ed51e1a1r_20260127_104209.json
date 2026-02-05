@@ -1,0 +1,78 @@
+{
+  "call_id": "f51c2307a0bdbd23dbaa056ed51e1a1r",
+  "caller_phone": "08639824217",
+  "call_start_time": "2026-01-27T16:11:06.857662+05:30",
+  "call_end_time": "2026-01-27T16:12:09.480774+05:30",
+  "call_duration_seconds": 62,
+  "segments": [
+    {
+      "speaker": "customer",
+      "text": "riegen."
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "I'm giving a call from another number."
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", just hold on for a minute."
+    },
+    {
+      "speaker": "agent",
+      "text": " wait."
+    },
+    {
+      "speaker": "customer",
+      "text": "rating another call from another number. It is ringing."
+    },
+    {
+      "speaker": "agent",
+      "text": " here."
+    },
+    {
+      "speaker": "customer",
+      "text": "'s disconnected."
+    },
+    {
+      "speaker": "agent",
+      "text": " there?"
+    },
+    {
+      "speaker": "customer",
+      "text": "call went disconnected."
+    },
+    {
+      "speaker": "customer",
+      "text": "your can try initiating other call because of all already converting with this right now."
+    },
+    {
+      "speaker": "customer",
+      "text": ", any one of you can give a call and test it right away."
+    },
+    {
+      "speaker": "agent",
+      "text": " you with?"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "agent",
+      "text": " to know?"
+    },
+    {
+      "speaker": "customer",
+      "text": "NITIN, is this clear?"
+    }
+  ],
+  "booking_data": null
+}

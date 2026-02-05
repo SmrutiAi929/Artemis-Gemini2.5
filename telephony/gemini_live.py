@@ -3,6 +3,11 @@ Gemini Live session client for telephony.
 
 This is the server-side equivalent of the browser demo logic in `frontend/geminilive.js`,
 implemented for asyncio Python websockets.
+
+Supports:
+- Audio streaming (PCM16 base64)
+- Input/Output transcription
+- Function calling (tools) for structured data capture
 """
 
 from __future__ import annotations
@@ -10,8 +15,8 @@ from __future__ import annotations
 import asyncio
 import json
 import ssl
-from dataclasses import dataclass
-from typing import AsyncIterator, Optional
+from dataclasses import dataclass, field
+from typing import AsyncIterator, Optional, List, Dict, Any
 
 import certifi
 import google.auth
@@ -30,6 +35,9 @@ class GeminiSessionConfig:
     enable_affective_dialog: bool = True
     enable_input_transcription: bool = True
     enable_output_transcription: bool = True
+    
+    # Tools/Function calling
+    tools: Optional[List[Dict[str, Any]]] = None  # Gemini tools definition
 
     # Barge-in / activity detection tuned for telephony
     vad_silence_ms: int = 300
@@ -57,10 +65,17 @@ class GeminiLiveSession:
         }
         ssl_context = ssl.create_default_context(cafile=certifi.where())
 
-        # Use extra_headers for broad compatibility with websockets versions.
-        self._ws = await websockets.connect(
-            self.cfg.service_url, extra_headers=headers, ssl=ssl_context
-        )
+        # websockets 16.0 uses 'additional_headers' instead of 'extra_headers'
+        # Try both for compatibility
+        try:
+            self._ws = await websockets.connect(
+                self.cfg.service_url, additional_headers=headers, ssl=ssl_context
+            )
+        except TypeError:
+            # Fallback for older versions
+            self._ws = await websockets.connect(
+                self.cfg.service_url, extra_headers=headers, ssl=ssl_context
+            )
 
         # Send setup message
         setup_msg = {
@@ -94,8 +109,32 @@ class GeminiLiveSession:
             setup_msg["setup"]["input_audio_transcription"] = {}
         if self.cfg.enable_output_transcription:
             setup_msg["setup"]["output_audio_transcription"] = {}
+        
+        # Add tools if configured
+        if self.cfg.tools:
+            setup_msg["setup"]["tools"] = self.cfg.tools
 
         await self.send_json(setup_msg)
+    
+    async def send_tool_response(self, function_call_id: str, response: Dict[str, Any]) -> None:
+        """
+        Send a tool/function call response back to Gemini.
+        
+        Args:
+            function_call_id: The ID of the function call to respond to
+            response: The response data to send
+        """
+        tool_response_msg = {
+            "tool_response": {
+                "function_responses": [
+                    {
+                        "id": function_call_id,
+                        "response": response
+                    }
+                ]
+            }
+        }
+        await self.send_json(tool_response_msg)
 
     async def close(self) -> None:
         if self._ws is not None and not self._ws.closed:

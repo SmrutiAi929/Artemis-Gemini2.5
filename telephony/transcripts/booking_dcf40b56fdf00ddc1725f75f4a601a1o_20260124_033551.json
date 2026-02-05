@@ -1,0 +1,16 @@
+{
+  "call_id": "dcf40b56fdf00ddc1725f75f4a601a1o",
+  "caller_phone": "09556091099",
+  "caller_name": "Jyoti",
+  "patient_name": "Rinku",
+  "patient_age": 12,
+  "patient_gender": "male",
+  "doctor_name": "Dr. Arpit Jain",
+  "department": "",
+  "appointment_date": "2026-01-26",
+  "appointment_time": "15:00",
+  "reason_for_visit": "",
+  "special_requests": "",
+  "captured_at": "2026-01-24T09:05:51.457182+05:30",
+  "booking_confirmed": true
+}

@@ -1,0 +1,77 @@
+{
+  "call_id": "2a6796ba13f3b8dadb7149ff83411a1l",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-21T11:34:32.035753+05:30",
+  "call_end_time": "2026-01-21T11:35:54.080503+05:30",
+  "call_duration_seconds": 82,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "call will be recorded."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "please tell me which are doctor are available?"
+    },
+    {
+      "speaker": "agent",
+      "text": " you prefer?"
+    },
+    {
+      "speaker": "customer",
+      "text": ". B. K. Jha"
+    },
+    {
+      "speaker": "agent",
+      "text": " Gauri?"
+    },
+    {
+      "speaker": "customer",
+      "text": "m."
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", this is name is Alok."
+    },
+    {
+      "speaker": "agent",
+      "text": " and gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "9 8 and male gender"
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "2a6796ba13f3b8dadb7149ff83411a1l",
+    "caller_phone": "08006187577",
+    "caller_name": "Alok",
+    "patient_name": "Alok",
+    "patient_age": 59,
+    "patient_gender": "male",
+    "doctor_name": "Dr. DK Jhamb",
+    "department": "",
+    "appointment_date": "2026-01-21",
+    "appointment_time": "12:00",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-21T11:35:49.032737+05:30",
+    "booking_confirmed": true
+  }
+}

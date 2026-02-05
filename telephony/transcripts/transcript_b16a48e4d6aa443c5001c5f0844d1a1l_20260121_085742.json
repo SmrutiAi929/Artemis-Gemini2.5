@@ -1,0 +1,93 @@
+{
+  "call_id": "b16a48e4d6aa443c5001c5f0844d1a1l",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-21T14:25:32.788094+05:30",
+  "call_end_time": "2026-01-21T14:27:42.925546+05:30",
+  "call_duration_seconds": 130,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Gaurav."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "को मुझे दिखाना चाहिए?"
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", are you there?"
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "is me, Sneha. Can you please suggest me some doctors?"
+    },
+    {
+      "speaker": "agent",
+      "text": " and gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "aged 21 female"
+    },
+    {
+      "speaker": "agent",
+      "text": " you prefer?"
+    },
+    {
+      "speaker": "customer",
+      "text": "कोई विवेक, दीपक का टाइम बताइए।"
+    },
+    {
+      "speaker": "agent",
+      "text": " for you?"
+    },
+    {
+      "speaker": "customer",
+      "text": ":30 today"
+    },
+    {
+      "speaker": "agent",
+      "text": " Is"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "b16a48e4d6aa443c5001c5f0844d1a1l",
+    "caller_phone": "08006187577",
+    "caller_name": "Gouri",
+    "patient_name": "Sneha",
+    "patient_age": 21,
+    "patient_gender": "female",
+    "doctor_name": "Dr. Vivek Vaibhav",
+    "department": "",
+    "appointment_date": "2026-01-21",
+    "appointment_time": "15:30",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-21T14:27:37.720938+05:30",
+    "booking_confirmed": true
+  }
+}

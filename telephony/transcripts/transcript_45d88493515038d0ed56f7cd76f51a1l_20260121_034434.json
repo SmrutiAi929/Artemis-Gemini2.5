@@ -1,0 +1,129 @@
+{
+  "call_id": "45d88493515038d0ed56f7cd76f51a1l",
+  "caller_phone": "09556091099",
+  "call_start_time": "2026-01-21T09:12:14.494255+05:30",
+  "call_end_time": "2026-01-21T09:14:34.804759+05:30",
+  "call_duration_seconds": 140,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is Rabi."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "want to consultation with doctor."
+    },
+    {
+      "speaker": "customer",
+      "text": "esh Patekar"
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "cima"
+    },
+    {
+      "speaker": "agent",
+      "text": " age?"
+    },
+    {
+      "speaker": "customer",
+      "text": "3"
+    },
+    {
+      "speaker": "agent",
+      "text": "And gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "female"
+    },
+    {
+      "speaker": "agent",
+      "text": " ji?"
+    },
+    {
+      "speaker": "customer",
+      "text": "irtel, is it available today?"
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    },
+    {
+      "speaker": "customer",
+      "text": "డ్ బై"
+    },
+    {
+      "speaker": "agent",
+      "text": "Alvida."
+    },
+    {
+      "speaker": "customer",
+      "text": "you, bye bye."
+    },
+    {
+      "speaker": "agent",
+      "text": "Alvida."
+    },
+    {
+      "speaker": "customer",
+      "text": "say, \"bye\"."
+    },
+    {
+      "speaker": "agent",
+      "text": "Alvida."
+    },
+    {
+      "speaker": "customer",
+      "text": "sé bye."
+    },
+    {
+      "speaker": "agent",
+      "text": "Alvida."
+    },
+    {
+      "speaker": "customer",
+      "text": "bye"
+    },
+    {
+      "speaker": "agent",
+      "text": "Alvida."
+    }
+  ],
+  "booking_data": {
+    "call_id": "45d88493515038d0ed56f7cd76f51a1l",
+    "caller_phone": "09556091099",
+    "caller_name": "Ravi",
+    "patient_name": "Seema",
+    "patient_age": 23,
+    "patient_gender": "female",
+    "doctor_name": "Dr. Mukesh Patekar",
+    "department": "",
+    "appointment_date": "2026-01-21",
+    "appointment_time": "12:00",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-21T09:13:42.177265+05:30",
+    "booking_confirmed": true
+  }
+}

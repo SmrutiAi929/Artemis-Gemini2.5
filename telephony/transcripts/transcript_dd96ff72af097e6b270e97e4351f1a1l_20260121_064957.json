@@ -1,0 +1,109 @@
+{
+  "call_id": "dd96ff72af097e6b270e97e4351f1a1l",
+  "caller_phone": "09971113297",
+  "call_start_time": "2026-01-21T12:18:07.283241+05:30",
+  "call_end_time": "2026-01-21T12:19:57.033757+05:30",
+  "call_duration_seconds": 109,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Tamil"
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "आपके पास?"
+    },
+    {
+      "speaker": "agent",
+      "text": " hain?"
+    },
+    {
+      "speaker": "customer",
+      "text": "के लिए कौन से डॉक्टर है आपके इधर?"
+    },
+    {
+      "speaker": "agent",
+      "text": " hain?"
+    },
+    {
+      "speaker": "customer",
+      "text": ". Hemant ka consultation kitna hai?"
+    },
+    {
+      "speaker": "agent",
+      "text": " hain?"
+    },
+    {
+      "speaker": "customer",
+      "text": ", कर दीजिए अपॉइंटमेंट।"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "6"
+    },
+    {
+      "speaker": "agent",
+      "text": "Aur age?"
+    },
+    {
+      "speaker": "customer",
+      "text": "0 साल"
+    },
+    {
+      "speaker": "agent",
+      "text": " rahega?"
+    },
+    {
+      "speaker": "customer",
+      "text": "हो सकता है क्या?"
+    },
+    {
+      "speaker": "agent",
+      "text": " chahiye?"
+    },
+    {
+      "speaker": "customer",
+      "text": "है। कल के लिए दे दीजिए।"
+    },
+    {
+      "speaker": "agent",
+      "text": " hai?"
+    },
+    {
+      "speaker": "customer",
+      "text": "10:00 ठीक रहेगा।"
+    },
+    {
+      "speaker": "agent",
+      "text": " Alvida!"
+    }
+  ],
+  "booking_data": {
+    "call_id": "dd96ff72af097e6b270e97e4351f1a1l",
+    "caller_phone": "09971113297",
+    "caller_name": "Ramesh",
+    "patient_name": "Naman",
+    "patient_age": 10,
+    "patient_gender": "male",
+    "doctor_name": "Dr. Hemant Gogia",
+    "department": "",
+    "appointment_date": "2026-01-22",
+    "appointment_time": "10:00",
+    "reason_for_visit": "",
+    "special_requests": "",
+    "captured_at": "2026-01-21T12:19:51.871310+05:30",
+    "booking_confirmed": true
+  }
+}

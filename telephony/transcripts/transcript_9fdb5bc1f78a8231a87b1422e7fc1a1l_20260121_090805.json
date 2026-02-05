@@ -1,0 +1,70 @@
+{
+  "call_id": "9fdb5bc1f78a8231a87b1422e7fc1a1l",
+  "caller_phone": "08006187577",
+  "call_start_time": "2026-01-21T14:36:35.753719+05:30",
+  "call_end_time": "2026-01-21T14:38:05.073715+05:30",
+  "call_duration_seconds": 89,
+  "segments": [
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "고 있 덱"
+    },
+    {
+      "speaker": "agent",
+      "text": " it?"
+    },
+    {
+      "speaker": "customer",
+      "text": "name is Neha."
+    },
+    {
+      "speaker": "agent",
+      "text": " you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "ही है, स्नेहा, स्नेहा, नॉट, मी, है,"
+    },
+    {
+      "speaker": "agent",
+      "text": " you?"
+    },
+    {
+      "speaker": "customer",
+      "text": "facing headache, headache."
+    },
+    {
+      "speaker": "agent",
+      "text": " Sneha?"
+    },
+    {
+      "speaker": "customer",
+      "text": "."
+    },
+    {
+      "speaker": "agent",
+      "text": " please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "1 y m"
+    },
+    {
+      "speaker": "agent",
+      "text": " gender?"
+    },
+    {
+      "speaker": "customer",
+      "text": "ने"
+    },
+    {
+      "speaker": "agent",
+      "text": " to see?"
+    }
+  ],
+  "booking_data": null
+}
